@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fiqh-al-lahib-v9';
+const CACHE_NAME = 'fiqh-al-lahib-v10';
 const CORE_ASSETS = [
   './',
   './index.html',
