@@ -456,7 +456,7 @@
   }
 
   function updateProgressUI() {
-    const total = DATA.meta.totalSubtopics || 20;
+    const total = DATA.meta.totalSubtopics || 22;
     const done = state.readSubs.size;
     const pct = Math.round((done / total) * 100);
     $('#progressText').textContent = `${done} / ${total} Subtopik (${pct}%)`;
@@ -860,7 +860,7 @@
     const pillsEl = $('#summaryQuickPills');
     const opts = [
       `<option value="exec" selected>Rumusan Umum 4 Bahagian &amp; 4 Teras Utama</option>`,
-      `<option value="all-subtopics">Semua ${DATA.meta.totalSubtopics} Intisari Subtopik (Fihris #1–#20)</option>`,
+      `<option value="all-subtopics">Semua ${DATA.meta.totalSubtopics} Intisari Subtopik (Fihris #1–#22)</option>`,
     ];
     DATA.chapters.forEach((ch, ci) => {
       opts.push(`<option value="ch-${ci}">${escHtml(ch.sectionLabel)} — Rumusan &amp; ${ch.subtopics.length} Subtopik</option>`);

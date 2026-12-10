@@ -7,9 +7,9 @@ window.FIQH_LAHIB_DATA = {
     "author": "Imām al-Ḥaramayn al-Juwaynī · Tahzīb Muḥammad Aḥmad al-Rāsyid",
     "publisher": "Web-PWA Dwibahasa Arab-Melayu · Kebajikan & Pengajian Ilmu (Naskhah 2002)",
     "credit": "Suntingan dan susunan web-PWA oleh: @Nagieb.SY",
-    "totalWords": 63084,
+    "totalWords": 63085,
     "totalFootnotes": 127,
-    "totalSubtopics": 20,
+    "totalSubtopics": 22,
     "totalQuotes": 20,
     "totalGlossary": 30,
     "totalInfographics": 8,
@@ -19,9 +19,9 @@ window.FIQH_LAHIB_DATA = {
   "sectionMeta": [
     {
       "id": "all",
-      "label": "Semua (20 Subtopik Fihris)",
+      "label": "Semua (22 Subtopik Fihris)",
       "short": "Semua",
-      "subCount": 20
+      "subCount": 22
     },
     {
       "id": "muqaddimat",
@@ -33,7 +33,7 @@ window.FIQH_LAHIB_DATA = {
       "id": "rukun1",
       "label": "Rukun 1: Perihal Kepimpinan (al-Imāmah)",
       "short": "Rukun 1 · Imāmah",
-      "subCount": 8
+      "subCount": 10
     },
     {
       "id": "rukun2",
@@ -2390,14 +2390,11 @@ window.FIQH_LAHIB_DATA = {
           "fihrisNo": 12,
           "num": "1.8",
           "page": 75,
+          "section": "rukun1",
           "title": "Bab 8 — Tugas & Tanggungjawab Imam dan Pemerintah dalam Urusan Agama, Jihad, Kehakiman & Baitulmal",
           "titleAr": "البَابُ الثَّامِنُ: مَا يُنَاطُ بِالأَئِمَّةِ وَالوُلَاةِ مِنْ أَحْكَامِ الإِسْلَامِ",
-          "summary": "**Bab 8**—yang merangkumi hampir seperempat daripada kitab *Al-Ghiyāthī*—menghuraikan secara sistematik bidang kuasa imam dan pemerintah dalam dua paksi utama: **urusan agama** (memelihara akidah umat, mematahkan bidaah dengan hujah atau kuasa, menyeru orang kafir, dan menjaga syiar ibadah zahir seperti Jumaat, hari raya, haji dan solat berjemaah) serta **urusan dunia** yang terbahagi kepada *ṭalab mā lam yaḥṣul* (jihad secara berterusan mengikut kemampuan di bawah komando imam) dan *ḥifẓ mā ḥaṣal* (pertahanan sempadan *sadd al-thughūr*, keselamatan dalam negeri, penegakan *ḥudūd* dan *ta‘zīr* yang tidak melampaui had syarak, pembelaan fakir miskin di waktu kebuluran, serta pembiayaan tentera tetap *al-murtaziqah* dan agihan baitulmal). Al-Juwaynī turut merumuskan teori **pengerahan harta golongan berada ketika baitulmal kosong** (*khulū bayt al-māl*), cukai berkala ke atas hasil tanaman apabila *ghanīmah* tidak mencukupi (yang wajib dimansuhkan semula apabila baitulmal pulih), serta kewajipan mutlak syarat **ijtihad** bagi seorang hakim (*qāḍī*).",
-          "keyPoints": [
-            "**Pemeliharaan Agama & Jihad**: Imam memelihara akidah masyarakat awam di atas manhaj Salaf tanpa mengganggu khilaf fikah *furū‘*, mematahkan bidaah yang memecah-belahkan umat, menjaga syiar zahir ibadah tanpa mensyaratkan izin imam bagi sahnya solat Jumaat, dan menerajui jihad mengikut kemampuan (*imkān*) bukan kuota tahunan kaku.",
-            "**Keadilan Sosial, *Ta‘zīr* & Dasar Fiskal Baitulmal**: Hukuman takzir tidak boleh melampaui *ḥudūd* (menolak pandangan membunuh dalam takzir atau menggantikan syarak dengan akal semata-mata); dalam kebuluran melampau orang berada menyimpan bekalan setahun dan menyalurkan bakinya; manakala ketika baitulmal kosong imam berhak mengerah lebihan harta orang kaya atau mengenakan cukai sementara atas hasil tanaman demi membiayai tentera tetap (*al-murtaziqah*) dan ulama.",
-            "**Pengawasan Wakil & Syarat Mujtahid Hakim**: Imam tidak boleh beruzlah beribadah sambil melepaskan pengawasan induk negara; pegawai tugas khusus memadai dengan amanah dan kecekapan, tetapi hakim (*qāḍī*) menurut al-Syafi'i dan al-Juwayni wajib bertaraf mujtahid kerana seorang *muqallid* tidak layak memaksa para mujtahid tunduk kepada pilihan taklidnya yang lemah."
-          ],
+          "status": "complete",
+          "wordCount": 7313,
           "footnoteNums": [
             70,
             71,
@@ -2412,15 +2409,14 @@ window.FIQH_LAHIB_DATA = {
             80,
             81,
             82,
-            83,
-            84,
-            85,
-            86,
-            87,
-            88,
-            89
+            83
           ],
-          "wordCount": 12306,
+          "summary": "Bahagian induk Bab 8 menghuraikan tujuan syariat serta tugas utama imam dalam dua lapangan besar: pemeliharaan asas dan cabang agama (membendung bidaah, menegakkan syiar Jumaat, haji dan amar makruf nahi mungkar) serta pengurusan urusan dunia merangkumi kewajipan jihad, pengawalan sempadan, hukuman takzir, pembelaan golongan kelaparan, dan persiapan angkatan tentera serta agihan baitulmal.",
+          "keyPoints": [
+            "**Pemeliharaan Agama:** Mempertahankan akidah daripada kesesatan, melaksanakan syiar umum seperti Jumaat serta ibadah haji, dan menyeru ahli bidaah kembali kepada kebenaran.",
+            "**Pertahanan & Keadilan Awam:** Membentuk kekuatan jihad, menjaga sempadan negara, membendung jenayah serta pemberontakan, dan menyelamatkan rakyat daripada kelaparan.",
+            "**Persiapan Tentera & Baitulmal:** Mengurus sumber baitulmal secara adil bagi membiayai ketenteraan serta keperluan maslahat umat."
+          ],
           "blocks": [
             {
               "type": "h3",
@@ -2673,146 +2669,6 @@ window.FIQH_LAHIB_DATA = {
             {
               "type": "p",
               "text": "Golongan ketiga: Golongan yang berhak menerima bahagian daripada harta baitulmal walaupun mereka kaya, tanpa digantungkan hak mereka itu pada keperluan menampung kefakiran—mereka ialah Bani Hasyim dan Bani al-Muttalib yang dinamakan dalam Kitab Allah sebagai *dhū al-qurbā* (kaum kerabat Nabi). Mereka berhak menerima satu bahagian daripada seperlima harta *fay’* dan *ghanīmah* tanpa mengambil kira soal kefakiran atau kecukupan mengikut mazhab Imam al-Syafi'i rahimahullah; nas-nas yang jelas dan amalan para khalifah telah menyaksikan kebenaran mazhab beliau."
-            },
-            {
-              "type": "h3",
-              "text": "Fasal Pertama: Kekosongan Baitulmal & Pengerahan Harta Golongan Kaya"
-            },
-            {
-              "type": "p",
-              "text": "Apabila tangan penjaga rakyat (imam) telah kosong daripada harta sedangkan keperluan negara amat mendesak, maka alangkah ingin tahunya saya bagaimanakah hukumnya dan apakah jalan penyelesaian isu ini? Sekiranya imam sekadar menantikan datangnya harta pada masa hadapan, nescaya binasalah para pejuang dan kebinasaan mereka akan mencetuskan keadaan paling buruk; sebaliknya jika dia bertindak bebas menghulurkan tangan merampas apa sahaja harta yang ditemuinya tanpa kawalan syarak, nescaya hal itu membawa kepada kerosakan sistem serta terkeluar daripada ketentuan syarak dalam perkataan dan perbuatan. Telah pun kami dahulukan sebelum ini bahawa kita tidak boleh mencipta kaedah-kaedah baharu bagi menguruskan kerajaan sekadar mengikut pertimbangan akal semata-mata tanpa ada sandarannya daripada syariat Nabi Muhammad al-Mustafa SAW. Apabila imam diuji dengan kekosongan baitulmal ini, hendaklah dia bertenang dan memperhalusi penelitiannya di situ, kerana dia sedang tersepit antara dua bahaya besar: pertama, mendedahkan wilayah Islam kepada kehancuran; dan kedua, mengambil harta rakyat tanpa menyandarkan hak pengambilannya kepada landasan syarak yang diiktiraf lagi dikenali. Allah jualah Pemberi taufik dan kemudahan, dan Dialah yang selayaknya memakbulkan orang yang mengharapkan pertolongan-Nya."
-            },
-            {
-              "type": "p",
-              "text": "Oleh itu, kami katakan: Apabila baitulmal kosong, keadaan terbahagi kepada tiga situasi, dan kami susun kepada tiga bahagian lalu kami kemukakan bagi setiap bahagian sumber hukumnya serta penerapan isu siasah di atas tuntutan syarak. Apabila baitulmal kosong, tidak terlepas daripada salah satu daripada tiga keadaan: Pertama, orang-orang kafir—*wa al-‘iyādz billāh*—menyerang dan memijak bumi Islam. Kedua, mereka belum menyerangnya, tetapi kita mengesan kelemahan pada tentera Islam dan menjangkakan perpecahan serta kehancuran jika tidak memperoleh dana, yang seterusnya mengundang keberanian orang kafir di segenap penjuru dan hasrat mereka menceroboh sempadan negeri. Ketiga, tentera Islam di sempadan dan pos kawalan masih mempunyai kelengkapan, kekuatan, dan kesiapsiagaan, namun jika mereka dikerahkan untuk berperang dan berjihad mereka memerlukan tambahan persiapan, dan jika tidak dibantu dana maka terputuslah usaha jihad."
-            },
-            {
-              "type": "p",
-              "text": "Pembahagian inilah asas fasal ini. Adapun keadaan pertama apabila orang-orang kafir telah menceroboh bumi Islam, seluruh pendukung syariah bersepakat bahawa wajib ke atas kaum Muslimin bergerak pantas mempertahankan tanah air secara berkumpulan mahupun bersendirian. Apabila itulah pegangan para imam, maka apalah nilainya harta benda ketika berdepan serangan kengerian seperti itu apabila timbul keperluan kepadanya? Seluruh harta dunia jika dibandingkan dengan setitik darah pun tidak akan menyamai dan tidak akan mengimbanginya! Apabila darah sedang mengalir, maka harta benda dalam keadaan ini menjadi sesuatu yang remeh. Seluruh kaum Muslimin juga bersepakat bahawa apabila terdapat pada suatu zaman golongan miskin yang terabai lagi melarat, wajib ke atas orang-orang kaya berusaha menampung keperluan mereka; demikian juga mereka bersepakat mewajibkan sumbangan harta dalam menguruskan jenazah dan lain-lain *farḍ kifāyah*. Jelaslah dengan sejelas-jelas keterangan bahawa wajib ke atas orang-orang kaya dalam keadaan pertama ini membelanjakan lebihan harta mereka sehingga malapetaka ini terangkat dan kelompok penceroboh itu terpatahkan."
-            },
-            {
-              "type": "p",
-              "text": "Adapun keadaan kedua—apabila pencerobohan belum berlaku, namun kita bimbang dan merasai ancamannya akibat terputusnya sumber dana serta goyahnya kedudukan tentera, yang jika kita tidak segera menangani bahaya yang dikhuatiri itu nescaya pada sangkaan kuat ia pasti berlaku—maka keadaan kedua ini digabungkan secara pasti (*qaṭ‘ī*) dengan keadaan pertama. Tidak halal dalam agama melengahkan tindakan membela Islam dan kaum Muslimin sehingga musuh kafir benar-benar berani menceroboh; kerana jika berlaku kelengahan dan penangguhan dalam keadaan sebegini, nescaya terurailah ikatan negara dan hancurlah keteraturan pemerintahan. Mencegah sebelum berlaku lebih ringan daripada mengangkat bala sesudah menimpa, dan seluruh harta dunia tidak sebanding dengan bahaya pencerobohan kafir ke atas walau sebuah kampung daripada negeri-negeri Islam yang padanya tertumpah darah kaum Muslimin atau tercemar kehormatan wanita; jika ia telah berlaku dan terjadi, tiada lagi jalan memulihkan apa yang telah berlalu selain penyesalan dan menggigit jari kecewa. Justeru, keadaan kedua ini terhukum sama seperti keadaan pertama."
-            },
-            {
-              "type": "p",
-              "text": "Adapun keadaan ketiga—iaitu kita tidak khuatiri serangan musuh kafir, sama ada di wilayah tertentu mahupun secara umum, namun pengerahan pasukan untuk berperang dan berjihad di negeri musuh menuntut tambahan kelengkapan dan persiapan—maka adakah imam boleh mewajibkan orang-orang kaya dan berada membelanjakan harta untuk persiapan jihad tersebut? Inilah tempat penelitian dan medan pemikiran. Sebahagian ulama berpendapat imam tidak boleh membebankan mereka berbuat demikian, sebaliknya hendaklah menunggu perolehan dana sedia ada bagi menghantar pasukan tentera. Namun pandangan yang saya pilih dengan penuh keyakinan ialah imam berhak mewajibkan golongan kaya mengeluarkan daripada lebihan harta mereka kadar yang menghasilkan kecukupan dan kekuatan; kerana menegakkan jihad merupakan kewajipan ke atas para hamba, dan menggerakkan pasukan tentera sedaya mungkin ke negara musuh ialah kemestian tanpa kompromi—betapa dekatnya keengganan kita mara kepada mereka dengan kemaraan mereka mendatangi kita serta keberanian mereka terhadap kita! Apabila kita tidak membenarkan pengabaian mana-mana *farḍ kifāyah* sekalipun, maka amalan paling mulia dalam *farḍ kifāyah*—iaitu ekspedisi jihad—tentu lebih utama untuk dipelihara. Urusan pemerintahan apabila tidak ditangani sejak permulaannya akan menyeret masalah yang sukar diubati apabila berlarutan."
-            },
-            {
-              "type": "p",
-              "text": "Jika ditanya: Kalian telah menyebut bahawa tangan imam berhak mencapai harta orang-orang kaya ketika bersiap mengerahkan tentera ke medan jihad; maka apakah pendapat kalian sekiranya pasukan tentera tetap sudah mempunyai bekalan dan kelengkapan mereka dalam penempatan, kawalan sempadan (*murābaṭah*), dan peperangan mengikut masanya, tetapi baitulmal telah kosong atau hampir kosong, lalu imam khuatiri bencana dahsyat akibat kekosongan baitulmal jika berlaku serangan balas mengejut pihak kafir (*‘akrah* [84]) ataupun kekalahan (*dabrah* [85]) ke atas para mujahidin—di mana terdahulu kewajipan menyediakan simpanan bekalan dan menempatkan penyediaan dana setaraf dengan penyediaan anggota tentera, sedangkan simpanan itu salah satu daripada dua kelengkapan utama; maka apakah hukumnya dalam hal itu? Saya menjawab: Sekiranya tentera tetap sekadar berkawal di sempadan dan pos kawalan namun tidak bergerak melancarkan ekspedisi jihad ke matlamat luar, hal itu bererti menghentikan jihad. Tambahan pula terdapat faktor lain, iaitu sebahagian besar hasil baitulmal datang daripada harta orang kafir yang ditawan oleh kaum Muslimin (melalui *fay’* dan *ghanīmah*); apabila jihad terhenti, terputuslah saluran harta yang mengalir masuk ke dalam baitulmal, yang akhirnya membawa kepada kerosakan dan kehancuran hingga sukar lagi mempertahankan sempadan! Malah penjaga harta anak kecil sekalipun diperintahkan agar tidak membatasi pandangannya kepada keperluan semasa semata-mata, bahkan mesti merancang masa depannya dengan mengembangkan hartanya—tidaklah urusan keseluruhan umat Islam lebih rendah nilainya daripada urusan seorang anak kecil, dan tidak pula pandangan imam yang mengurus wilayah Islam lebih singkat pemikirannya daripada seorang penjaga anak yatim! Sebaliknya, jika tentera Islam sedang giat berperang di medan jihad sehingga saluran masuk harta ke baitulmal tidak terputus dan keadaan berjalan lancar teratur, maka jauhlah keharusan menyentuh harta rakyat semata-mata bagi kemungkinan jauh yang belum pasti."
-            },
-            {
-              "type": "p",
-              "text": "Jika ditanya: Kalian telah menyebut dalam pembahagian tadi bahawa imam mengambil sumber daripada harta orang-orang kaya; maka jelaskan, perincikan, dan terangkanlah punca pengambilan serta sudut dalilnya! Maka saya kembali menegaskan: Saya tidak gentar menetapkan suatu hukum yang belum dibukukan oleh para fuqaha terdahulu atau belum dibahaskan oleh para ulama; namun saya tidak mereka-reka dan tidak mengada-adakan sesuatu yang baharu, sebaliknya saya memerhatikan dasar syarak dan menggali makna yang selari dengan apa yang saya teliti dan usahakan. Demikianlah kaedah bertindak dalam menghadapi peristiwa-peristiwa baharu (*al-waqā’i‘ al-mustajaddah*) yang tidak ditemui jawapan sedia ada daripada para ulama. Para sahabat Nabi Muhammad al-Mustafa SAW RA sendiri tidak menemui dalam Kitabullah dan al-Sunnah melainkan nas-nas yang terbilang dan hukum-hakam yang terbatas bilangannya; namun mereka tetap memutuskan hukum dalam setiap peristiwa yang timbul tanpa melampaui dasar syarak dan tanpa melewati batasannya—lalu mereka mengajarkan kepada kita bahawa hukum-hukum Allah Taala terhadap peristiwa baharu tidak berpenghujung, namun di sebalik ketiadaan batas akhirnya ia tetap terbit daripada kaedah-kaedah yang terkawal kemas."
-            },
-            {
-              "type": "p",
-              "text": "Oleh itu, hendaklah perbincangan tentang harta ini—ketika baitulmal telah kosong dan berlaku suatu peristiwa baharu [86] yang tiada mazhab terdahulu mengenainya mahupun huraian daripada ulama silam—kita jalankan mengikut kaedah yang ditempuh oleh generasi terdahulu apabila mereka berdepan peristiwa yang belum pernah mereka lalui serta tiada nukilan mazhab mengenainya; apabila seseorang pemerhati mengikut jalan yang lurus, maka samalah kedudukan ulama terdahulu dengan ulama terkemudian. Maka kami katakan: Masyarakat berada dalam salah satu daripada dua keadaan."
-            },
-            {
-              "type": "p",
-              "text": "Keadaan pertama: Mereka ketiadaan ikutan, teladan, dan imam yang menghimpunkan perbezaan pendapat. Jika demikian keadaannya, maka tuntutan syarak dalam *farḍ kifāyah* ialah seluruh mukalaf yang berkemampuan akan berdosa jika mereka mengabaikan walaupun satu kefarduan; namun jika sekumpulan yang memadai melaksanakannya, gugurlah kefarduan itu daripada yang lain—tiada hak bagi sebahagian mukalaf mengarahkan tuntutan secara paksa ke atas sebahagian yang lain kerana mereka tidak terbahagi kepada penyeru dan yang diseru, dan kefarduan itu tidak tertumpu ke atas setiap individu tertentu secara *‘ayn*. Tidak tergambar pensyariatan *farḍ kifāyah* ketika ketiadaan pemerintah melainkan demikian. Sebagai contohnya ialah jihad: andaikata sesuatu zaman sunyi daripada seorang pemerintah, maka wajib ke atas kaum Muslimin memerangi golongan yang ingkar; apabila sekumpulan yang mencukupi bangkit melaksanakannya, gugurlah kefarduan daripada seluruh mukalaf yang lain—inilah hukumnya ketika mereka ketiadaan pemerintah."
-            },
-            {
-              "type": "p",
-              "text": "Keadaan kedua: Apabila mereka dipimpin oleh seorang imam yang ditaati, maka dialah yang menguruskan pengerahan bala tentera serta pengikatan perjanjian dan ikrar keamanan. Apabila dia mengerah sesuatu kelompok ke medan jihad, wajiblah ke atas mereka segera bersiap siaga tanpa berdolak-dalik atau berserah sesama sendiri; mereka tidak boleh berkata: *“Tugas yang engkau kerahkan kepada kami ini tidak tertumpu kepada kami secara khusus, biarlah orang lain yang melaksanakannya!”*—kerana kami telah membuktikan bahawa apabila kaum Muslimin melantik seorang pemerintah, maka dia menguruskan gerak kerja keluar dan masuk mereka persis dengan pengurusan seorang bapa terhadap anak-anaknya. Andaikata dibenarkan perintah dan larangannya dibantah dengan alasan yang melemahkan kedudukannya, nescaya tidak akan tercapai sebarang matlamat dalam apa yang ditinggalkan atau dilakukannya, dan pasti membawa kepada kepincangan yang sukar diperbaiki."
-            },
-            {
-              "type": "p",
-              "text": "Setelah asas itu mantap, kami bina di atasnya hukum harta dengan berkata: Andaikata zaman sunyi daripada imam yang menguruskan hal ehwal kaum Muslimin dan Islam, lalu dalam mendirikan jihad timbul keperluan mendesak kepada harta dan kelengkapan, maka kewajipan menyumbangkannya apabila terbukti keperluan tersebut berjalan mengikut hukum *farḍ kifāyah*; kerana harta benda tidaklah lebih mulia daripada nyawa manusia yang wajib didedahkan kepada bahaya-bahaya peperangan yang membawa maut dan kebinasaan! Demikianlah hukumnya apabila tiada pelindung (*wazar*) tempat bernaung pada zaman itu. Sebaliknya, apabila kaum Muslimin dipimpin oleh seorang pemerintah dan tangannya kosong daripada kelengkapan serta dana, maka dia berhak menentukan sebahagian orang kaya untuk menyumbangkan harta yang dituntut oleh darurat keadaan tanpa dapat dielakkan—sama seperti dia berhak mengerahkan sesiapa yang dipandangnya layak untuk bertugas ke medan perang. Tidak wajar seseorang merasa pelik terhadap kuasa hukum imam ke atas wang ringgitnya sedangkan hukum imam berkuat kuasa ke atas nyawa dan dirinya sendiri! Saya tidak menyatakan hal ini berdasarkan andaian atau diselubungi keraguan, bahkan saya memutuskannya secara yakin walaupun pada urusan yang ghaib daripada nas terperinci."
-            },
-            {
-              "type": "p",
-              "text": "Perkara ini akan bertambah jelas apabila saya sebutkan beberapa perincian daripada kaedah tersebut: Bagaimanakah dalilnya boleh dianggap jauh oleh orang yang cerdas lagi bijaksana, sedangkan dalam mengambil lebihan harta daripada para hartawan terkandung keringanan beban dan tanggungan bagi mereka serta penegakan daulah Islam di atas kemegahan kedaulatannya dalam keadaan paling sempurna? Sekiranya imam tidak membaik pulih bahagian benteng kerajaan yang hampir runtuh, nescaya sekalian makhluk berada di ambang kebinasaan—yang mana kerugian paling ringan dalam bencana itu ialah lenyapnya harta orang-orang kaya, malah boleh melangkaui kepada pertumpahan darah, tercariknya kehormatan, serta musibah-musibah dahsyat."
-            },
-            {
-              "type": "p",
-              "text": "Apabila huraian kita itu telah mantap, maka marilah kita katakan selepasnya: Tidak harus bagi imam dalam sebarang perjalanan hukum bertindak melulu dan berkuasa sesuka hati seperti perbuatan orang yang mengikut nafsu dan angan-angan; sebaliknya dia wajib membina segala urusannya—yang kecil mahupun yang besar—di atas landasan pandangan yang tepat dan kebenaran dalam setiap bab. Justeru, dia tidak mengerahkan suatu kaum ke medan jihad melainkan apabila melihat penentuan mereka itulah jalan petunjuk dan laluan kebenaran; demikian juga dia menggerakkan ke setiap kelompok orang kafir pasukan yang paling hampir kedudukannya ke arah negeri-negeri tersebut. Pengambilan harta juga berjalan mengikut keadaan yang sama: hendaklah dia menyarankan para hartawan di setiap wilayah agar membelanjakan harta pada kadar yang membolehkan pertahanan berdiri teguh. Apa yang kami sebutkan ini bukanlah pembatasan dan kawalan mutlak dalam perbahasan, melainkan sekadar mendatangkan contoh; dan dalam kegawatan keadaan, selepas pertolongan Allah, pertimbangan tepat imamlah yang menjadi sandaran."
-            },
-            {
-              "type": "p",
-              "text": "Sebagai pelengkap huraian dalam hal ini: Apabila kaum Muslimin telah memiliki tempat perlindungan serta menjadikan seorang tokoh sebagai tempat bernaung bagi segala urusan penting mereka, maka tidak harus bagi mereka menentang, menolak, dan membangkangnya. Apabila berlaku suatu peristiwa umum yang darurat untuk mempertahankannya menuntut kelengkapan serta dana lengkap sedangkan tangan imam kosong dan peti-peti harta negara tidak berisi, lalu dia berpandangan untuk memungut dana daripada orang-orang kaya dalam kalangan mukminin, maka dia berhak melaksanakannya mengikut kadar pertimbangan terbaik yang dikehendakinya dan meratakannya ke atas golongan berada serta berharta di seluruh pelosok negeri. Jika sukar untuk meratakan kutipan secara menyeluruh dan dia berpendapat lebih tepat mengkhususkan beberapa pihak tertentu—lalu setiap kali berlaku krisis baharu dia memungut pula daripada kelompok yang lain—maka wajiblah dalam semua itu dipatuhi perintahnya dan dijauhi larangannya; namun hendaklah imam dalam melakukannya berada di atas penelitian paling sempurna dan fikiran paling tepat. Jika pandangannya menuntut penetapan individu tertentu secara khusus, dia mengemukakan tuntutan itu kepada mereka secara khusus, dengan memerhatikan orang yang banyak hartanya lagi sedikit tanggungannya—malah boleh jadi dipilih orang yang dikhuatiri kekayaan melampau itu akan menjerumuskannya ke dalam kezaliman dan kerosakan jika dibiarkan. Apabila pemegang jawatan *imāmah* tidak sunyi daripada ketajaman penelitian dan ketepatan fikiran, maka dalam apa yang telah kami nyatakan secara terang atau isyaratkan secara halus ini sudah memadai sebagai pedoman."
-            },
-            {
-              "type": "p",
-              "text": "Dalam kalangan ulama ada yang berpendapat bahawa imam mengambil apa yang diambilnya daripada orang kaya itu sebagai pinjaman (*iqtiṛāḍ*) atas tanggungan baitulmal dalam semua keadaan; apabila sumber hasil dan pendapatan baitulmal telah pulih semula, wajiblah dipulangkan apa yang dipinjam itu. Ada pula pihak yang berpendapat: jika dia meratakan pungutan ke atas semua hartawan di negara dan golongan kaya dalam kalangan masyarakat, tiada tuntutan pemulangan; namun jika dia mengkhususkan sebahagian sahaja, maka kutipan itu tidak lain hanyalah pinjaman."
-            },
-            {
-              "type": "p",
-              "text": "Kami sebutkan sekarang hujah yang dipegang oleh setiap kelompok, kemudian kami jelaskan jalan penyelidikan yang tepat. Pihak yang berkata imam meminjam berhujah bahawa kadar kewajipan harta telah ditetapkan salurannya secara terperinci dalam kaedah-kaedah agama dan pegangan kaum Muslimin; malah Rasulullah SAW sendiri apabila golongan miskin dan fakir mengalami kesempitan, Baginda meminjam daripada orang-orang kaya dan adakalanya menyegerakan kutipan zakat sebelum tempohnya [87]. Sekiranya dibenarkan mengambil tanpa sifat pinjaman, tentulah Baginda SAW telah menerangkannya agar diteladani oleh umat sesudah Baginda ketika berdepan kesempitan. Mereka turut berhujah bahawa jika cara pengambilan harta melangkaui saluran yang terkawal serta jalan yang telah dijelaskan oleh syariah, nescaya tangan-tangan akan bebas merampas harta manusia sehingga tiada pemilik harta yang berasa aman dengan hartanya."
-            },
-            {
-              "type": "p",
-              "text": "Pandangan yang diredai pada sisi saya ialah bahawa hujahan itu merupakan sifat pengecut, kelemahan semangat, serta kelalaian daripada jalan penelitian yang benar! Sesungguhnya imam berhak mengambil daripada pihak-pihak yang telah kami nyatakan itu kadar yang dipandangnya dapat menampung keperluan mengikut kaedah yang telah kami bentangkan, dan tidak wajib ke atasnya menganggapnya sebagai pinjaman—sama ada pengambilan itu dikenakan ke atas individu tertentu mahupun ke atas seluruh orang berada. Dalilnya ialah: andaikata kita andaikan suatu zaman yang kosong daripada pemerintah yang ditaati, nescaya tetap wajib ke atas sekalian mukalaf menunaikan *farḍ kifāyah* tanpa menantikan sebarang bayaran balik. Apabila mereka dipimpin oleh seorang imam, maka seolah-olah mereka telah mewakilkannya untuk mentadbir mereka melalui penentuan dan penjelasan tugas; kalau bukan kerana adanya imam, hampir pasti mereka akan saling menyerah tanggungjawab dan berlepas tangan sesama sendiri sehingga dosa tertimpa ke atas kesemua mereka. Imam yang berwibawa mencegah sikap saling menghindar dan bertelingkah itu serta membawa tokoh-tokoh masyarakat untuk bergilir-gilir memikul kewajipan yang mesti dilepaskan bebannya oleh seluruh masyarakat. Perkara yang lebih menjelaskan maksud ini ialah: sekiranya imam meminjam, nescaya dia hanya membayar balik pinjaman itu daripada lebihan harta yang tidak diperlukan di dalam baitulmal; sedangkan boleh jadi timbul semula keperluan mendesak terhadap apa yang pada awalnya disangka sebagai lebihan, lalu keadaan menuntut dikutip semula apa yang telah kita bayar kepada pemiutang tersebut dan urusan pentadbiran menjadi kelam-kabut sehingga terus-menerus berada dalam kitaran membayar dan mengutip semula—dan apa sahaja yang membawa kepada *tasalsul* (rantai yang tiada berkesudahan), maka pada kedudukannya ia tidak lurus dan tidak sah."
-            },
-            {
-              "type": "p",
-              "text": "Prinsip yang wajib menjadi sandaran ialah bahawa setiap peristiwa baharu yang berlaku dalam masyarakat Islam, maka wajib ke atas penganut Islam menegakkan perintah Allah padanya—sama ada dengan usaha mereka sendiri apabila mereka ketiadaan pemimpin yang mengurus mereka, ataupun dengan mematuhi perintah wali mereka. Apabila mereka telah mematuhi perintah Allah dengan diri atau harta mereka mengikut kepelbagaian keadaan masing-masing, maka penantian mereka terhadap pulangan semula harta tersebut memberi isyarat seolah-olah mereka tidak memikul tanggungjawab asal yang dibebankan oleh Tuhan mereka! Ini merupakan sangkaan yang dusta dan pandangan yang tidak tepat; kerana kaum Muslimin itulah pihak yang ditujukan taklif syarak, sedangkan imam dalam kewajipan mematuhi hukum-hakam Islam hanyalah seorang individu daripada kalangan manusia—cuma dia dilantik sebagai wakil dalam melaksanakan hukum-hakam tersebut. Apabila tuntutan kewajipan telah tertunai, tiada lagi harapan untuk menuntut ganti balik; dan sekiranya mengalir masuk harta baharu ke dalam baitulmal, maka habuan kaum Muslimin daripadanya ialah persediaan bagi menghadapi keperluan-keperluan pada masa hadapan. Inilah penghujung huraian mengenai topik ini."
-            },
-            {
-              "type": "p",
-              "text": "Sekarang saya katakan pula: Saya tidak menghalang imam daripada meminjam ke atas harta negara sekiranya dia memandang langkah itu dapat menenangkan hati rakyat serta memudahkan jalan memperoleh dana apabila berlakunya sesuatu peristiwa atau serangan mendadak. Apa yang saya kemukakan tadi bukanlah pengharaman terhadap peminjaman, sebaliknya penjelasan tentang apa yang dibenarkan bagi imam melakukannya; urusan itu diserahkan kepada pertimbangan atau penilaian terbaiknya pada permulaan dan pengakhiran setiap urusan. Kesimpulannya: apabila menimpa suatu musibah besar yang penanganannya memerlukan harta, jika di dalam baitulmal ada harta maka keperluannya ditampung daripada harta itu; jika tiada harta di dalam baitulmal maka beban itu turun ke atas harta seluruh kaum Muslimin—apabila keperluan telah tertampung daripada harta mereka, maka selesailah dan putuslah tanggungan serta tuntutannya; dan apabila datang harta baharu kelak, harta yang datang itu disediakan pula untuk bencana-bencana yang akan datang."
-            },
-            {
-              "type": "p",
-              "text": "Jika ditanya: Bukankah para fuqaha telah menyebut bahawa pemilik makanan apabila menemui seorang yang terpaksa (*muḍṭarr*) yang berada dalam kelaparan teruk hampir menemui ajal, pemilik makanan tidak wajib menyerahkan makanan itu tanpa bayaran ganti, sedangkan menyelamatkan nyawa termasuk *farḍ kifāyah* sepanjang masa? Kami menjawab: Masalah tersebut menurut pegangan kami merujuk kepada keadaan apabila orang yang terpaksa itu memiliki harta sama ada di tempat lain atau di tangan; adapun jika dia tidak memiliki apa-apa pun, maka wajib menampung kelaparannya tanpa dia menanggung kewajipan membayar ganti—dan saya tidak mengetahui sebarang khilaf bahawa menampung keperluan golongan terdesak dalam pelbagai kebuluran wajib ke atas orang-orang berada. Manakala apa yang diriwayatkan oleh golongan terdahulu mengenai Rasulullah SAW meminjam ketika keperluan mendesak dan menyegerakan zakat, maka saya tidak menafikan keharusan hal itu, bahkan saya mengharuskan peminjaman apabila keadaan menuntut dan terputusnya sumber dana. Inilah penamat maksud daripada fasal ini, yang merupakan salah satu daripada tiga fasal yang dijanjikan selepas pengukuhan prinsip-prinsip asas."
-            },
-            {
-              "type": "h3",
-              "text": "Fasal Kedua: Penetapan Cukai Berkala ke Atas Hasil Tanaman bagi Pembiayaan Tentera Tetap"
-            },
-            {
-              "type": "p",
-              "text": "Dengan fasal ini sempurnalah maksud bagi sebahagian perkara terdahulu. Iaitu apabila tentera Islam bertambah ramai—maksud saya tentera bergaji tetap yang tersusun dalam daftar ketenteraan—dan membesar pula perbelanjaan sara hidup yang membiayai kecukupan mereka secara berterusan sepanjang masa, sedangkan keluasan wilayah serta banyaknya sempadan dan pos kawalan di pelbagai pelosok tidak dapat berdiri teguh melainkan dengan ramainya anggota bersenjata yang sentiasa bersiap siaga bertempur—lalu imam membahagikan mereka mengikut pelbagai cabang dan tugas serta menyusun mereka pasukan demi pasukan: ada yang ditugaskan membersihkan kawasan negara daripada perompak ganas, ada yang bertugas di dalam negeri bagi mematahkan golongan yang menyimpang daripada jalan kebenaran, ada yang ditempatkan mengawal kubu dan benteng, serta pasukan induk utama yang mengiringi imam dan para panglima tentera di wilayah-wilayah—apabila pentadbiran negara telah sampai ke tahap ini, kebiasaannya apa yang dibelanjakan daripada seperlima harta *ghanīmah* dan *fay’* tidak lagi mampu menampung keperluan asas dan mengekalkan jumlah tentera. Kerana sebagaimana kita berjaya mengalahkan musuh, adakalanya kita pula diuji kekalahan; perang itu silih berganti, dan harta rampasan menurut dasar syarak bukanlah matlamat utama, kerana matlamat sebenar ialah mengikhlaskan diri berjihad demi meninggikan kalimah Allah dan memelihara agama. Justeru, sesebuah negara tidak akan tegak berdiri dengan hanya mengharapkan harta rampasan perang, dan imam mesti berpegang pada tali penyangga yang paling kukuh sepanjang zaman."
-            },
-            {
-              "type": "p",
-              "text": "Oleh itu, saya katakan—dan hanya Allah tempat memohon pertolongan: Tidak dapat tidak mesti ada penetapan cukai dana (*tawẓīf amwāl*) yang dipandang oleh imam mampu menampung perbelanjaan tetap tentera. Apabila imam mengenakan kadar yang ringan daripada hasil yang banyak ke atas hasil tanaman dan buah-buahan, mudah bagi rakyat menanggungnya dan teraturlah kaedah pemerintahan serta keadaannya. Andaikata manusia ketiadaan sultan yang menahan serangan musuh daripada ladang dan ternakan mereka, nescaya mereka memerlukan perbelanjaan berlipat kali ganda daripada apa yang kami isyaratkan itu semata-mata untuk menggajikan pengawal-pengawal bersenjata! Sekiranya orang yang jahil lagi dungu mengingkari perkara itu, kami katakan: Adakah engkau mengingkari bahawa apa yang disebutnya itu merupakan pandangan yang paling tepat? Jika dia berdegil dan mendakwa sebaliknya, saya tinggalkan dia bersama dakwaannya itu—kerana tidak akan berjaya sama sekali seorang *muqallid* yang mengikut hawa nafsunya dalam ber-*taqlīd*."
-            },
-            {
-              "type": "p",
-              "text": "Sebaliknya, jika dia mengakuinya, maka telah tetap bahawa persiapan dengan jumlah tentera dan kelengkapan yang maksimum merupakan kewajipan mutlak yang tidak memadai sekadar mengharapkan harta rampasan perang—dan sudah sedia maklum bahawa sekiranya kita dikejutkan oleh bencana perang, nescaya kita terpaksa memerah kantung harta rakyat demi menolak serangan musuh. Jika ditanya: Perkara ini tidak pernah berlaku pada zaman Khulafa al-Rasyidin! Kami menjawab: Apabila meluasnya keperluan dan bertambahnya perbelanjaan khusus negara, Amirul Mukminin Umar RA mengambil langkah menetapkan *kharāj* (cukai tanah) dan cukai kemudahan ke atas tanah-tanah Iraq [88]. Perkara yang kami sebutkan ini ialah prinsip menyeluruh yang jauh sumber penggaliannya daripada kes-kes terpencil, terbit daripada kesaksian-kesaksian yang putus lagi pasti daripada kaedah induk syariah; apabila timbul keperluan mendesak dan terbukti keadaan darurat dalam memelihara negara kepada bantuan dana yang mengalir berterusan—sedangkan jika imam memilih tokoh-tokoh berada tertentu secara individu nescaya hal itu mencetuskan rasa dengki dalam hati dan sangkaan buruk dalam sanubari—maka apabila ditetapkan ke atas buah-buahan dan hasil tanaman suatu kadar yang ringan, ia menjadi jalan yang diredai dalam memelihara tentera dan rakyat."
-            },
-            {
-              "type": "p",
-              "text": "Kemudian, sekiranya datang harta rampasan perang (*maghānim*) dan baitulmal kembali kukuh dengan bahagian seperlimanya hingga berat sangkaan akan berkekalannya kecukupan dana ke suatu tempoh yang dijangkakan, maka hendaklah imam menggugurkan cukai-cukai berkala tersebut ketika itu; kerana ia bukanlah kewajipan tetap yang dinaskan (*tawqīfiyyah*) dan bukan pula kadar yang ditentukan syarak secara kekal, sebaliknya kami memandangnya berdasarkan penelitian terhadap maslahat-maslahat menyeluruh. Justeru, bilamana baitulmal telah kukuh dan mencukupi, imam menggugurkan serta memaafkan apa yang pernah dikutipnya; dan apabila kembali tanda-tanda keperluan mendesak, imam menghidupkan semula kaedahnya. Fasal yang saya huraikan dengan panjang lebar ini menoleh kembali kepada perkara yang telah saya sebutkan dahulu tentang penyimpanan dana: saya tidak sekali-kali membenarkan imam menghulurkan tangannya ke atas harta umat Islam semata-mata untuk membina bilik simpanan di setiap penjuru, mengumpul timbunan harta dan perbendaharaan, serta bermegah dengan kemewahan dan keangkuhan; sebaliknya dia hanya menyalurkan untuk keperluan perbelanjaan yang berterusan sepanjang masa mengikut apa yang telah kami gariskan. Semoga Allah merahmati insan yang menelaah fasal ini lalu bersikap adil dan saksama, tidak terikat membabi-buta pada jalan kebiasaan lamanya, dan tidak pula bertindak melampau; kerana apa yang termuat dalam fasal ini merupakan jalan yang paling lurus dan laluan paling tepat menuju hakikat kebenaran."
-            },
-            {
-              "type": "h3",
-              "text": "Perihal Para Wakil Imam, Panglima Perang & Syarat Ijtihad Hakim (Qāḍī)"
-            },
-            {
-              "type": "p",
-              "text": "Tidak mungkin bagi imam mengendalikan sendiri segala urusan penting kaum Muslimin di seluruh wilayah yang telah melebar segenap penjurunya; tiada jalan lain baginya selain melantik wakil dan pengganti dalam pelaksanaan hukum-hakamnya. Namun tugas yang tidak boleh digantikan oleh sesiapa pun daripadanya ialah menelaah dan mengawasi induk segala urusan (*muṭāla‘āt kulliyyāt al-umūr*). Sekiranya dia menyerahkan pengawasan induk itu kepada orang lain dengan niat untuk tidak lagi memeriksa dan menyiasat—walaupun diserahkan kepada seorang yang dipercayai serta diarahkan supaya rajin menyiasat—lalu dia memilih untuk menyendiri beribadah kepada Allah, menjauhkan diri daripada meneliti urusan umat, serta memilih kesenangan, kemewahan, dan ketenangan, maka perbuatan itu tidak harus sama sekali; dia bakal dipertanggungjawabkan dengan hak umat pada hari kiamat, dituntut, dicela, dan dihukum, malah jika dia berlarutan demikian boleh berakhir dengan hukum kefasikan (*tafsīq*)."
-            },
-            {
-              "type": "p",
-              "text": "Justeru, jawatan imam menuntut pelaksanaannya terhadap pengawasan umum ke atas hak-hak rakyat dan para wakil yang dilantik memerintah mereka sepanjang masa. Adapun perincian urusan, apa yang diuruskan sendiri oleh imam maka itulah asasnya; manakala urusan yang dilantik padanya seorang wakil yang cekap, berdikari, berupaya menangkis bahaya, serta sentiasa peka dalam tugas yang diserahkan kepadanya, maka pelantikan wakil dalam perincian tugas itu adalah harus tanpa khilaf. Seterusnya, bidang yang diwakilkan itu terbahagi kepada dua: pertama, urusan khusus yang matlamatnya terkandung dalam peraturan yang diterangkan oleh imam serta garis panduan yang ditetapkannya, lalu imam memeteraikan watikah pelantikan (*mansyūr*) mengikut kandungannya dan dijadikan perlembagaan kerja (*dustūr*) oleh pegawai yang dilantik; dan kedua, urusan umum yang tersebar kes-kesnya dalam kalangan rakyat, yang maksudnya tidak dapat dikawal oleh peraturan bertulis atau watikah yang tersusun rapi."
-            },
-            {
-              "type": "p",
-              "text": "Adapun urusan khusus, ia seperti memungut zakat dan hasil cukai galian; sesiapa yang dilantik imam untuk sesuatu tugas daripada jenis ini, hendaklah dia menghimpunkan dua sifat: pertama, pemeliharaan diri dan kepatuhan agama; dan kedua, keberanian serta kecekapan yang layak bagi tugas yang dipikul dan dikendalikannya. Tidak disyaratkan dia menjadi seorang mujtahid yang mencapai martabat mufti, kerana imam menetapkan baginya kadar nisab dan zakat. Termasuk dalam jenis ini juga penyerahan tugas memimpin bala tentera ke negeri-negeri kafir: hendaklah terhimpun pada orang yang dikalungkan amanah ini sifat amanah, ketegasan, dan keberanian; hendaklah dia terdiri daripada tokoh yang telah ditempa pengalaman dan dididik oleh pelbagai medan hidup, tidak dilambatkan daripada merebut peluang oleh sifat pengecut apabila peluang terbuka, bahkan menyambar pada saat peluang tiba persis dengan burung helang (*ṣaqr*) yang menjunam menyambar mangsanya; dan hendaklah dia arif tentang tipu daya peperangan serta disukai tenteranya, bukannya dibenci kerana terlalu bengis."
-            },
-            {
-              "type": "p",
-              "text": "Adapun urusan yang bersifat umum dan tidak dapat dibatasi maksudnya dengan arahan bertulis, ia seperti bidang kehakiman (*al-qaḍā’*) dan duduk memutuskan pertikaian antara pihak-pihak yang bertelingkah—yang turut berkait dengannya urusan harta dan darah, penjatuhan hukuman ke atas penceroboh, menegakkan keadilan dan pembelaan, serta mencegah tindakan melangkaui jalan kezaliman. Ini merupakan tugas serta amalan paling agung, lalu menuntut daripada penyandangnya sifat-sifat kesempurnaan yang akan kami jelaskan: antaranya ialah beragama, amanah, menyelimuti diri dengan jubah ketaatan agama, berpegang teguh dengan sebab-sebab amanah dan pemeliharaan maruah, akal yang matang lagi tajam, pandangan yang tepat lagi benar, serta pancaindera pendengaran dan penglihatan."
-            },
-            {
-              "type": "p",
-              "text": "Seterusnya, mazhab Imam Muhammad bin Idris al-Syafi'i RA menetapkan bahawa syarat menduduki kerusi kehakiman antara hamba Allah ialah menghimpunkan sifat-sifat ijtihad; manakala Abu Hanifah rahimahullah tidak mensyaratkan perkara itu [89]. Para fuqaha menyebut masalah ini tergolong dalam bab-bab yang bersifat sangkaan (*maẓnūnāt*); namun pandangan yang saya pilih secara pasti (*qaṭ‘ī*) ialah wajib mensyaratkan ijtihad! Saya akan menjelaskan jalan ketepatan dalam perkara ini dengan mengemukakan satu kaedah induk yang amat besar manfaatnya dalam hukum-hakam ijtihad, lalu saya katakan—dan hanya ke atas kemudahan daripada-Nya tempat bersandar: Seorang *muqallid* mempunyai suatu bentuk penelitian dalam menentukan tokoh yang ditaklidinya, dan tidak harus baginya bertaklid kepada mana-mana mufti yang disukainya sesuka hati dalam keadaan mazhab-mazhab saling berbeza serta pendapat dan tuntutan hukum saling berjauhan—bagaimanakah harus memilih sesuka hati antara mengambil mazhab yang mengharamkan dengan mazhab yang menghalalkan? Sama sekali tidak tergambar keharusan menempuh jalan demikian!"
-            },
-            {
-              "type": "p",
-              "text": "Justeru, sesiapa daripada kalangan *muqallid* yang berpandangan bahawa mazhab al-Syafi'i lebih unggul dan jalannya lebih jelas berdasarkan prinsip-prinsip umum yang diyakininya, maka dia tidaklah meyakini—jika dia mempunyai sekelumit akal—bahawa imamnya itu wajib maksum daripada ketergelinciran; bahkan tiada yang maksum melainkan para nabi! Dalam setiap masalah yang berlaku, seorang *muqallid* tetap menganggap ada kemungkinan imamnya tersilap dalam maksud masalah itu dan kebenaran berada di pihak ulama yang menyalahinya; cuma yang lebih kuat pada sangkaannya mengikut kadar ilmu dan kefahamannya ialah imamnya lebih layak mencapai kebenaran dalam majoriti masalah—inilah batas tertinggi yang berlegar dalam sanubarinya. Apabila seorang hakim itu bertaraf mujtahid, tiada syak bahawa dia membuatkan pihak-pihak yang bertikai di hadapan majlisnya tunduk mengikut keputusannya, bukannya dia yang mengikut mereka; kerana mewajibkannya mengikut pihak-pihak yang berselisih di atas kepelbagaian mazhab akan mencetuskan percanggahan yang mustahil ditunaikan. Jawatan wilayah kehakiman sememangnya menuntut agar pemerintah itu menjadi pihak yang diikuti tanpa dapat dielakkan, kerana dia mengatasi mereka dengan jawatan wilayah tersebut dan kemudian dengan kepimpinannya dalam agama; sekiranya dia membawa seorang mujtahid lain tunduk mengikut keputusannya, sebabnya ialah walaupun mujtahid itu setaraf dengannya dalam ijtihad, hakim tersebut mengatasi mereka dengan kuasa wilayah kehakimannya."
-            },
-            {
-              "type": "p",
-              "text": "Sebaliknya, jika kita mengandaikan hakim itu seorang *muqallid*: sekiranya dia bertaklid kepada imam zamannya, maka dia sebenarnya memaksa para mujtahid zaman itu tunduk kepada fatwa tokoh yang ditaklidinya, padahal sandaran dan pegangannya hanyalah ijtihad lemah orang awam yang dengannya dia memilih tokoh ikutan tersebut—seolah-olah dia memaksa para mujtahid tunduk kepada hukum pandangannya yang lemah! Ini merupakan perkara mustahil yang tidak tersembunyi kebatilannya bagi sesiapa yang berilmu. Jika hakim itu bertaklid kepada sebahagian imam terdahulu yang telah wafat, maka *taqlīd*-nya itu lebih lemah lagi; kerana dia sekadar berkeyakinan secara umum tanpa perincian bahawa tokoh yang ditaklidinya lebih utama daripada yang lain, lalu terhimpunlah di atas kelemahan penelitian umumnya kelemahan berganda dalam perincian setiap masalah—maka bagaimanakah teratur memaksa para imam kaum Muslimin tunduk kepada penelitian seorang *muqallid* dalam memilih pihak yang ditaklidinya?! Perkara yang memantapkan hakikat ini ialah bahawa penelitian seorang *muqallid* dalam menentukan seorang imam bukanlah penelitian yang hakiki; bagaimanakah dapat meneliti orang yang tiada kepakaran? Justeru, ia adalah penelitian yang jalannya semata-mata darurat (untuk dirinya sendiri) kerana tanpanya akan bertembung baginya hukum haram dan halal; sedangkan apa yang berjalan atas dasar darurat, sifatnya mestilah khusus bagi orang yang berada dalam darurat itu sahaja dan tidak melampaui kepada orang lain—sama seperti keharusan memakan bangkai yang hanya terkhusus bagi orang yang nyata daruratnya!"
-            },
-            {
-              "type": "p",
-              "text": "Inilah pendapat saya mengenai pensyaratan ijtihad bagi orang yang menduduki kerusi memutuskan pertikaian antara hamba Allah. Sekalipun para fuqaha menggolongkan masalah ini dalam perkara *maẓnūnāt*, namun saya tidak mengetahui sebarang khilaf dalam kalangan kaum Muslimin bahawa syaratnya tetap mesti orang yang dilantik untuk memutuskan pertikaian dan perbicaraan itu ialah seorang yang cerdas, menonjol berbanding masyarakat awam yang jahil, serta terbilang dalam kalangan orang-orang yang bijaksana. Dia wajib memahami peristiwa kes yang dihadapkan kepadanya mengikut hakikat sebenarnya, peka mengenal pasti punca kerumitan dan tempat kemusykilan padanya, kemudian memilih seorang mufti dan meyakini bahawa kata-kata mufti itu pada hak dirinya setaraf dengan sabda Rasulullah SAW pada hak generasi yang hidup sezaman dengan Baginda—lalu dia menjadikannya ikutan dan teladan. Sebaliknya, jika dia sendiri tidak memahami kes yang dibicarakan, maka bagaimanakah hukumnya boleh berkuat kuasa padanya?! Tiada sesuatu pun di alam ciptaan Allah yang lebih memalukan daripada seorang yang menduduki kerusi hakim, yang sekiranya dia ingin menceritakan kembali kes yang telah dijatuhkannya hukuman, dia tidak mampu menggambarkannya!"
             }
           ],
           "arabicBlocks": [
@@ -3067,7 +2923,118 @@ window.FIQH_LAHIB_DATA = {
             {
               "type": "p",
               "ar": "وَالصِّنْفُ الثَّالِثُ: قَوْمٌ إِلَيْهِمْ طَائِفَةٌ مِنْ مَالِ بَيْتِ المَالِ عَلَى غِنَاهُمْ، وَلَا يُوقَفُ اسْتِحْقَاقُهُمْ عَلَى سَدِّ حَاجَةٍ، وَهُمْ بَنُو هَاشِمٍ، وَبَنُو المُطَّلِبِ المُسَمَّوْنَ فِي كِتَابِ اللهِ ذَا القُرْبَى؛ فَهَؤُلَاءِ يَسْتَحِقُّونَ سَهْمًا مِنْ خُمُسِ الفَيْءِ وَالغَنِيمَةِ مِنْ غَيْرِ اعْتِبَارِ حَاجَةٍ وَكِفَايَةٍ، عِنْدَ الإِمَامِ الشَّافِعِيِّ رَحِمَهُ اللهُ. وَقَدْ شَهِدَتْ بِصِحَّةِ مَذْهَبِهِ النُّصُوصُ الصَّرِيحَةُ، وَسِيَرُ الخُلَفَاءِ."
+            }
+          ]
+        },
+        {
+          "id": "r1-s8a",
+          "fihrisNo": 13,
+          "num": "1.8a",
+          "page": 96,
+          "section": "rukun1",
+          "title": "Bab 8 (Fasal 1) — Kekosongan Baitulmal & Pengerahan Harta Golongan Kaya",
+          "titleAr": "البَابُ الثَّامِنُ (الفَصْلُ الأَوَّلُ): خُلُوُّ بَيْتِ المَالِ وَتَوْظِيفُ الأَمْوَالِ عَلَى الأَغْنِيَاءِ",
+          "status": "complete",
+          "wordCount": 3051,
+          "footnoteNums": [
+            84,
+            85,
+            86,
+            87
+          ],
+          "summary": "Fasal Pertama ini membahaskan situasi genting apabila baitulmal kehabisan dana sedangkan musuh mengancam wilayah umat Islam. Imām al-Ḥaramayn al-Juwaynī mengharuskan pemerintah mengambil lebihan harta golongan kaya sekadar keperluan darurat pertahanan, mengupas perbezaan antara harta halal tulen dengan harta bercampur syubhah, serta mengqiaskannya kepada kewajipan menyelamatkan orang yang hampir binasa akibat kebuluran (*muḍṭarr*).",
+          "keyPoints": [
+            "**Pengerahan Harta Darurat:** Apabila baitulmal kosong ketika ancaman pencerobohan musuh, imam berhak mengerah lebihan harta orang kaya demi kelangsungan jihad dan keselamatan umat.",
+            "**Keutamaan Nilai Nyawa & Agama:** Harta tidak boleh didahulukan berbanding nyawa umat dan kedaulatan Islam apabila keadaan memuncak kepada kemudaratan umum.",
+            "**Qiyas Hak Muḍṭarr:** Sebagaimana pemilik makanan wajib berkongsi lebihannya bagi menyelamatkan individu yang hampir mati kelaparan, golongan berharta turut memikul tanggungjawab kolektif ketika darurat negara."
+          ],
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "Fasal Pertama: Kekosongan Baitulmal & Pengerahan Harta Golongan Kaya"
             },
+            {
+              "type": "p",
+              "text": "Apabila tangan penjaga rakyat (imam) telah kosong daripada harta sedangkan keperluan negara amat mendesak, maka alangkah ingin tahunya saya bagaimanakah hukumnya dan apakah jalan penyelesaian isu ini? Sekiranya imam sekadar menantikan datangnya harta pada masa hadapan, nescaya binasalah para pejuang dan kebinasaan mereka akan mencetuskan keadaan paling buruk; sebaliknya jika dia bertindak bebas menghulurkan tangan merampas apa sahaja harta yang ditemuinya tanpa kawalan syarak, nescaya hal itu membawa kepada kerosakan sistem serta terkeluar daripada ketentuan syarak dalam perkataan dan perbuatan. Telah pun kami dahulukan sebelum ini bahawa kita tidak boleh mencipta kaedah-kaedah baharu bagi menguruskan kerajaan sekadar mengikut pertimbangan akal semata-mata tanpa ada sandarannya daripada syariat Nabi Muhammad al-Mustafa SAW. Apabila imam diuji dengan kekosongan baitulmal ini, hendaklah dia bertenang dan memperhalusi penelitiannya di situ, kerana dia sedang tersepit antara dua bahaya besar: pertama, mendedahkan wilayah Islam kepada kehancuran; dan kedua, mengambil harta rakyat tanpa menyandarkan hak pengambilannya kepada landasan syarak yang diiktiraf lagi dikenali. Allah jualah Pemberi taufik dan kemudahan, dan Dialah yang selayaknya memakbulkan orang yang mengharapkan pertolongan-Nya."
+            },
+            {
+              "type": "p",
+              "text": "Oleh itu, kami katakan: Apabila baitulmal kosong, keadaan terbahagi kepada tiga situasi, dan kami susun kepada tiga bahagian lalu kami kemukakan bagi setiap bahagian sumber hukumnya serta penerapan isu siasah di atas tuntutan syarak. Apabila baitulmal kosong, tidak terlepas daripada salah satu daripada tiga keadaan: Pertama, orang-orang kafir—*wa al-‘iyādz billāh*—menyerang dan memijak bumi Islam. Kedua, mereka belum menyerangnya, tetapi kita mengesan kelemahan pada tentera Islam dan menjangkakan perpecahan serta kehancuran jika tidak memperoleh dana, yang seterusnya mengundang keberanian orang kafir di segenap penjuru dan hasrat mereka menceroboh sempadan negeri. Ketiga, tentera Islam di sempadan dan pos kawalan masih mempunyai kelengkapan, kekuatan, dan kesiapsiagaan, namun jika mereka dikerahkan untuk berperang dan berjihad mereka memerlukan tambahan persiapan, dan jika tidak dibantu dana maka terputuslah usaha jihad."
+            },
+            {
+              "type": "p",
+              "text": "Pembahagian inilah asas fasal ini. Adapun keadaan pertama apabila orang-orang kafir telah menceroboh bumi Islam, seluruh pendukung syariah bersepakat bahawa wajib ke atas kaum Muslimin bergerak pantas mempertahankan tanah air secara berkumpulan mahupun bersendirian. Apabila itulah pegangan para imam, maka apalah nilainya harta benda ketika berdepan serangan kengerian seperti itu apabila timbul keperluan kepadanya? Seluruh harta dunia jika dibandingkan dengan setitik darah pun tidak akan menyamai dan tidak akan mengimbanginya! Apabila darah sedang mengalir, maka harta benda dalam keadaan ini menjadi sesuatu yang remeh. Seluruh kaum Muslimin juga bersepakat bahawa apabila terdapat pada suatu zaman golongan miskin yang terabai lagi melarat, wajib ke atas orang-orang kaya berusaha menampung keperluan mereka; demikian juga mereka bersepakat mewajibkan sumbangan harta dalam menguruskan jenazah dan lain-lain *farḍ kifāyah*. Jelaslah dengan sejelas-jelas keterangan bahawa wajib ke atas orang-orang kaya dalam keadaan pertama ini membelanjakan lebihan harta mereka sehingga malapetaka ini terangkat dan kelompok penceroboh itu terpatahkan."
+            },
+            {
+              "type": "p",
+              "text": "Adapun keadaan kedua—apabila pencerobohan belum berlaku, namun kita bimbang dan merasai ancamannya akibat terputusnya sumber dana serta goyahnya kedudukan tentera, yang jika kita tidak segera menangani bahaya yang dikhuatiri itu nescaya pada sangkaan kuat ia pasti berlaku—maka keadaan kedua ini digabungkan secara pasti (*qaṭ‘ī*) dengan keadaan pertama. Tidak halal dalam agama melengahkan tindakan membela Islam dan kaum Muslimin sehingga musuh kafir benar-benar berani menceroboh; kerana jika berlaku kelengahan dan penangguhan dalam keadaan sebegini, nescaya terurailah ikatan negara dan hancurlah keteraturan pemerintahan. Mencegah sebelum berlaku lebih ringan daripada mengangkat bala sesudah menimpa, dan seluruh harta dunia tidak sebanding dengan bahaya pencerobohan kafir ke atas walau sebuah kampung daripada negeri-negeri Islam yang padanya tertumpah darah kaum Muslimin atau tercemar kehormatan wanita; jika ia telah berlaku dan terjadi, tiada lagi jalan memulihkan apa yang telah berlalu selain penyesalan dan menggigit jari kecewa. Justeru, keadaan kedua ini terhukum sama seperti keadaan pertama."
+            },
+            {
+              "type": "p",
+              "text": "Adapun keadaan ketiga—iaitu kita tidak khuatiri serangan musuh kafir, sama ada di wilayah tertentu mahupun secara umum, namun pengerahan pasukan untuk berperang dan berjihad di negeri musuh menuntut tambahan kelengkapan dan persiapan—maka adakah imam boleh mewajibkan orang-orang kaya dan berada membelanjakan harta untuk persiapan jihad tersebut? Inilah tempat penelitian dan medan pemikiran. Sebahagian ulama berpendapat imam tidak boleh membebankan mereka berbuat demikian, sebaliknya hendaklah menunggu perolehan dana sedia ada bagi menghantar pasukan tentera. Namun pandangan yang saya pilih dengan penuh keyakinan ialah imam berhak mewajibkan golongan kaya mengeluarkan daripada lebihan harta mereka kadar yang menghasilkan kecukupan dan kekuatan; kerana menegakkan jihad merupakan kewajipan ke atas para hamba, dan menggerakkan pasukan tentera sedaya mungkin ke negara musuh ialah kemestian tanpa kompromi—betapa dekatnya keengganan kita mara kepada mereka dengan kemaraan mereka mendatangi kita serta keberanian mereka terhadap kita! Apabila kita tidak membenarkan pengabaian mana-mana *farḍ kifāyah* sekalipun, maka amalan paling mulia dalam *farḍ kifāyah*—iaitu ekspedisi jihad—tentu lebih utama untuk dipelihara. Urusan pemerintahan apabila tidak ditangani sejak permulaannya akan menyeret masalah yang sukar diubati apabila berlarutan."
+            },
+            {
+              "type": "p",
+              "text": "Jika ditanya: Kalian telah menyebut bahawa tangan imam berhak mencapai harta orang-orang kaya ketika bersiap mengerahkan tentera ke medan jihad; maka apakah pendapat kalian sekiranya pasukan tentera tetap sudah mempunyai bekalan dan kelengkapan mereka dalam penempatan, kawalan sempadan (*murābaṭah*), dan peperangan mengikut masanya, tetapi baitulmal telah kosong atau hampir kosong, lalu imam khuatiri bencana dahsyat akibat kekosongan baitulmal jika berlaku serangan balas mengejut pihak kafir (*‘akrah* [84]) ataupun kekalahan (*dabrah* [85]) ke atas para mujahidin—di mana terdahulu kewajipan menyediakan simpanan bekalan dan menempatkan penyediaan dana setaraf dengan penyediaan anggota tentera, sedangkan simpanan itu salah satu daripada dua kelengkapan utama; maka apakah hukumnya dalam hal itu? Saya menjawab: Sekiranya tentera tetap sekadar berkawal di sempadan dan pos kawalan namun tidak bergerak melancarkan ekspedisi jihad ke matlamat luar, hal itu bererti menghentikan jihad. Tambahan pula terdapat faktor lain, iaitu sebahagian besar hasil baitulmal datang daripada harta orang kafir yang ditawan oleh kaum Muslimin (melalui *fay’* dan *ghanīmah*); apabila jihad terhenti, terputuslah saluran harta yang mengalir masuk ke dalam baitulmal, yang akhirnya membawa kepada kerosakan dan kehancuran hingga sukar lagi mempertahankan sempadan! Malah penjaga harta anak kecil sekalipun diperintahkan agar tidak membatasi pandangannya kepada keperluan semasa semata-mata, bahkan mesti merancang masa depannya dengan mengembangkan hartanya—tidaklah urusan keseluruhan umat Islam lebih rendah nilainya daripada urusan seorang anak kecil, dan tidak pula pandangan imam yang mengurus wilayah Islam lebih singkat pemikirannya daripada seorang penjaga anak yatim! Sebaliknya, jika tentera Islam sedang giat berperang di medan jihad sehingga saluran masuk harta ke baitulmal tidak terputus dan keadaan berjalan lancar teratur, maka jauhlah keharusan menyentuh harta rakyat semata-mata bagi kemungkinan jauh yang belum pasti."
+            },
+            {
+              "type": "p",
+              "text": "Jika ditanya: Kalian telah menyebut dalam pembahagian tadi bahawa imam mengambil sumber daripada harta orang-orang kaya; maka jelaskan, perincikan, dan terangkanlah punca pengambilan serta sudut dalilnya! Maka saya kembali menegaskan: Saya tidak gentar menetapkan suatu hukum yang belum dibukukan oleh para fuqaha terdahulu atau belum dibahaskan oleh para ulama; namun saya tidak mereka-reka dan tidak mengada-adakan sesuatu yang baharu, sebaliknya saya memerhatikan dasar syarak dan menggali makna yang selari dengan apa yang saya teliti dan usahakan. Demikianlah kaedah bertindak dalam menghadapi peristiwa-peristiwa baharu (*al-waqā’i‘ al-mustajaddah*) yang tidak ditemui jawapan sedia ada daripada para ulama. Para sahabat Nabi Muhammad al-Mustafa SAW RA sendiri tidak menemui dalam Kitabullah dan al-Sunnah melainkan nas-nas yang terbilang dan hukum-hakam yang terbatas bilangannya; namun mereka tetap memutuskan hukum dalam setiap peristiwa yang timbul tanpa melampaui dasar syarak dan tanpa melewati batasannya—lalu mereka mengajarkan kepada kita bahawa hukum-hukum Allah Taala terhadap peristiwa baharu tidak berpenghujung, namun di sebalik ketiadaan batas akhirnya ia tetap terbit daripada kaedah-kaedah yang terkawal kemas."
+            },
+            {
+              "type": "p",
+              "text": "Oleh itu, hendaklah perbincangan tentang harta ini—ketika baitulmal telah kosong dan berlaku suatu peristiwa baharu [86] yang tiada mazhab terdahulu mengenainya mahupun huraian daripada ulama silam—kita jalankan mengikut kaedah yang ditempuh oleh generasi terdahulu apabila mereka berdepan peristiwa yang belum pernah mereka lalui serta tiada nukilan mazhab mengenainya; apabila seseorang pemerhati mengikut jalan yang lurus, maka samalah kedudukan ulama terdahulu dengan ulama terkemudian. Maka kami katakan: Masyarakat berada dalam salah satu daripada dua keadaan."
+            },
+            {
+              "type": "p",
+              "text": "Keadaan pertama: Mereka ketiadaan ikutan, teladan, dan imam yang menghimpunkan perbezaan pendapat. Jika demikian keadaannya, maka tuntutan syarak dalam *farḍ kifāyah* ialah seluruh mukalaf yang berkemampuan akan berdosa jika mereka mengabaikan walaupun satu kefarduan; namun jika sekumpulan yang memadai melaksanakannya, gugurlah kefarduan itu daripada yang lain—tiada hak bagi sebahagian mukalaf mengarahkan tuntutan secara paksa ke atas sebahagian yang lain kerana mereka tidak terbahagi kepada penyeru dan yang diseru, dan kefarduan itu tidak tertumpu ke atas setiap individu tertentu secara *‘ayn*. Tidak tergambar pensyariatan *farḍ kifāyah* ketika ketiadaan pemerintah melainkan demikian. Sebagai contohnya ialah jihad: andaikata sesuatu zaman sunyi daripada seorang pemerintah, maka wajib ke atas kaum Muslimin memerangi golongan yang ingkar; apabila sekumpulan yang mencukupi bangkit melaksanakannya, gugurlah kefarduan daripada seluruh mukalaf yang lain—inilah hukumnya ketika mereka ketiadaan pemerintah."
+            },
+            {
+              "type": "p",
+              "text": "Keadaan kedua: Apabila mereka dipimpin oleh seorang imam yang ditaati, maka dialah yang menguruskan pengerahan bala tentera serta pengikatan perjanjian dan ikrar keamanan. Apabila dia mengerah sesuatu kelompok ke medan jihad, wajiblah ke atas mereka segera bersiap siaga tanpa berdolak-dalik atau berserah sesama sendiri; mereka tidak boleh berkata: *“Tugas yang engkau kerahkan kepada kami ini tidak tertumpu kepada kami secara khusus, biarlah orang lain yang melaksanakannya!”*—kerana kami telah membuktikan bahawa apabila kaum Muslimin melantik seorang pemerintah, maka dia menguruskan gerak kerja keluar dan masuk mereka persis dengan pengurusan seorang bapa terhadap anak-anaknya. Andaikata dibenarkan perintah dan larangannya dibantah dengan alasan yang melemahkan kedudukannya, nescaya tidak akan tercapai sebarang matlamat dalam apa yang ditinggalkan atau dilakukannya, dan pasti membawa kepada kepincangan yang sukar diperbaiki."
+            },
+            {
+              "type": "p",
+              "text": "Setelah asas itu mantap, kami bina di atasnya hukum harta dengan berkata: Andaikata zaman sunyi daripada imam yang menguruskan hal ehwal kaum Muslimin dan Islam, lalu dalam mendirikan jihad timbul keperluan mendesak kepada harta dan kelengkapan, maka kewajipan menyumbangkannya apabila terbukti keperluan tersebut berjalan mengikut hukum *farḍ kifāyah*; kerana harta benda tidaklah lebih mulia daripada nyawa manusia yang wajib didedahkan kepada bahaya-bahaya peperangan yang membawa maut dan kebinasaan! Demikianlah hukumnya apabila tiada pelindung (*wazar*) tempat bernaung pada zaman itu. Sebaliknya, apabila kaum Muslimin dipimpin oleh seorang pemerintah dan tangannya kosong daripada kelengkapan serta dana, maka dia berhak menentukan sebahagian orang kaya untuk menyumbangkan harta yang dituntut oleh darurat keadaan tanpa dapat dielakkan—sama seperti dia berhak mengerahkan sesiapa yang dipandangnya layak untuk bertugas ke medan perang. Tidak wajar seseorang merasa pelik terhadap kuasa hukum imam ke atas wang ringgitnya sedangkan hukum imam berkuat kuasa ke atas nyawa dan dirinya sendiri! Saya tidak menyatakan hal ini berdasarkan andaian atau diselubungi keraguan, bahkan saya memutuskannya secara yakin walaupun pada urusan yang ghaib daripada nas terperinci."
+            },
+            {
+              "type": "p",
+              "text": "Perkara ini akan bertambah jelas apabila saya sebutkan beberapa perincian daripada kaedah tersebut: Bagaimanakah dalilnya boleh dianggap jauh oleh orang yang cerdas lagi bijaksana, sedangkan dalam mengambil lebihan harta daripada para hartawan terkandung keringanan beban dan tanggungan bagi mereka serta penegakan daulah Islam di atas kemegahan kedaulatannya dalam keadaan paling sempurna? Sekiranya imam tidak membaik pulih bahagian benteng kerajaan yang hampir runtuh, nescaya sekalian makhluk berada di ambang kebinasaan—yang mana kerugian paling ringan dalam bencana itu ialah lenyapnya harta orang-orang kaya, malah boleh melangkaui kepada pertumpahan darah, tercariknya kehormatan, serta musibah-musibah dahsyat."
+            },
+            {
+              "type": "p",
+              "text": "Apabila huraian kita itu telah mantap, maka marilah kita katakan selepasnya: Tidak harus bagi imam dalam sebarang perjalanan hukum bertindak melulu dan berkuasa sesuka hati seperti perbuatan orang yang mengikut nafsu dan angan-angan; sebaliknya dia wajib membina segala urusannya—yang kecil mahupun yang besar—di atas landasan pandangan yang tepat dan kebenaran dalam setiap bab. Justeru, dia tidak mengerahkan suatu kaum ke medan jihad melainkan apabila melihat penentuan mereka itulah jalan petunjuk dan laluan kebenaran; demikian juga dia menggerakkan ke setiap kelompok orang kafir pasukan yang paling hampir kedudukannya ke arah negeri-negeri tersebut. Pengambilan harta juga berjalan mengikut keadaan yang sama: hendaklah dia menyarankan para hartawan di setiap wilayah agar membelanjakan harta pada kadar yang membolehkan pertahanan berdiri teguh. Apa yang kami sebutkan ini bukanlah pembatasan dan kawalan mutlak dalam perbahasan, melainkan sekadar mendatangkan contoh; dan dalam kegawatan keadaan, selepas pertolongan Allah, pertimbangan tepat imamlah yang menjadi sandaran."
+            },
+            {
+              "type": "p",
+              "text": "Sebagai pelengkap huraian dalam hal ini: Apabila kaum Muslimin telah memiliki tempat perlindungan serta menjadikan seorang tokoh sebagai tempat bernaung bagi segala urusan penting mereka, maka tidak harus bagi mereka menentang, menolak, dan membangkangnya. Apabila berlaku suatu peristiwa umum yang darurat untuk mempertahankannya menuntut kelengkapan serta dana lengkap sedangkan tangan imam kosong dan peti-peti harta negara tidak berisi, lalu dia berpandangan untuk memungut dana daripada orang-orang kaya dalam kalangan mukminin, maka dia berhak melaksanakannya mengikut kadar pertimbangan terbaik yang dikehendakinya dan meratakannya ke atas golongan berada serta berharta di seluruh pelosok negeri. Jika sukar untuk meratakan kutipan secara menyeluruh dan dia berpendapat lebih tepat mengkhususkan beberapa pihak tertentu—lalu setiap kali berlaku krisis baharu dia memungut pula daripada kelompok yang lain—maka wajiblah dalam semua itu dipatuhi perintahnya dan dijauhi larangannya; namun hendaklah imam dalam melakukannya berada di atas penelitian paling sempurna dan fikiran paling tepat. Jika pandangannya menuntut penetapan individu tertentu secara khusus, dia mengemukakan tuntutan itu kepada mereka secara khusus, dengan memerhatikan orang yang banyak hartanya lagi sedikit tanggungannya—malah boleh jadi dipilih orang yang dikhuatiri kekayaan melampau itu akan menjerumuskannya ke dalam kezaliman dan kerosakan jika dibiarkan. Apabila pemegang jawatan *imāmah* tidak sunyi daripada ketajaman penelitian dan ketepatan fikiran, maka dalam apa yang telah kami nyatakan secara terang atau isyaratkan secara halus ini sudah memadai sebagai pedoman."
+            },
+            {
+              "type": "p",
+              "text": "Dalam kalangan ulama ada yang berpendapat bahawa imam mengambil apa yang diambilnya daripada orang kaya itu sebagai pinjaman (*iqtiṛāḍ*) atas tanggungan baitulmal dalam semua keadaan; apabila sumber hasil dan pendapatan baitulmal telah pulih semula, wajiblah dipulangkan apa yang dipinjam itu. Ada pula pihak yang berpendapat: jika dia meratakan pungutan ke atas semua hartawan di negara dan golongan kaya dalam kalangan masyarakat, tiada tuntutan pemulangan; namun jika dia mengkhususkan sebahagian sahaja, maka kutipan itu tidak lain hanyalah pinjaman."
+            },
+            {
+              "type": "p",
+              "text": "Kami sebutkan sekarang hujah yang dipegang oleh setiap kelompok, kemudian kami jelaskan jalan penyelidikan yang tepat. Pihak yang berkata imam meminjam berhujah bahawa kadar kewajipan harta telah ditetapkan salurannya secara terperinci dalam kaedah-kaedah agama dan pegangan kaum Muslimin; malah Rasulullah SAW sendiri apabila golongan miskin dan fakir mengalami kesempitan, Baginda meminjam daripada orang-orang kaya dan adakalanya menyegerakan kutipan zakat sebelum tempohnya [87]. Sekiranya dibenarkan mengambil tanpa sifat pinjaman, tentulah Baginda SAW telah menerangkannya agar diteladani oleh umat sesudah Baginda ketika berdepan kesempitan. Mereka turut berhujah bahawa jika cara pengambilan harta melangkaui saluran yang terkawal serta jalan yang telah dijelaskan oleh syariah, nescaya tangan-tangan akan bebas merampas harta manusia sehingga tiada pemilik harta yang berasa aman dengan hartanya."
+            },
+            {
+              "type": "p",
+              "text": "Pandangan yang diredai pada sisi saya ialah bahawa hujahan itu merupakan sifat pengecut, kelemahan semangat, serta kelalaian daripada jalan penelitian yang benar! Sesungguhnya imam berhak mengambil daripada pihak-pihak yang telah kami nyatakan itu kadar yang dipandangnya dapat menampung keperluan mengikut kaedah yang telah kami bentangkan, dan tidak wajib ke atasnya menganggapnya sebagai pinjaman—sama ada pengambilan itu dikenakan ke atas individu tertentu mahupun ke atas seluruh orang berada. Dalilnya ialah: andaikata kita andaikan suatu zaman yang kosong daripada pemerintah yang ditaati, nescaya tetap wajib ke atas sekalian mukalaf menunaikan *farḍ kifāyah* tanpa menantikan sebarang bayaran balik. Apabila mereka dipimpin oleh seorang imam, maka seolah-olah mereka telah mewakilkannya untuk mentadbir mereka melalui penentuan dan penjelasan tugas; kalau bukan kerana adanya imam, hampir pasti mereka akan saling menyerah tanggungjawab dan berlepas tangan sesama sendiri sehingga dosa tertimpa ke atas kesemua mereka. Imam yang berwibawa mencegah sikap saling menghindar dan bertelingkah itu serta membawa tokoh-tokoh masyarakat untuk bergilir-gilir memikul kewajipan yang mesti dilepaskan bebannya oleh seluruh masyarakat. Perkara yang lebih menjelaskan maksud ini ialah: sekiranya imam meminjam, nescaya dia hanya membayar balik pinjaman itu daripada lebihan harta yang tidak diperlukan di dalam baitulmal; sedangkan boleh jadi timbul semula keperluan mendesak terhadap apa yang pada awalnya disangka sebagai lebihan, lalu keadaan menuntut dikutip semula apa yang telah kita bayar kepada pemiutang tersebut dan urusan pentadbiran menjadi kelam-kabut sehingga terus-menerus berada dalam kitaran membayar dan mengutip semula—dan apa sahaja yang membawa kepada *tasalsul* (rantai yang tiada berkesudahan), maka pada kedudukannya ia tidak lurus dan tidak sah."
+            },
+            {
+              "type": "p",
+              "text": "Prinsip yang wajib menjadi sandaran ialah bahawa setiap peristiwa baharu yang berlaku dalam masyarakat Islam, maka wajib ke atas penganut Islam menegakkan perintah Allah padanya—sama ada dengan usaha mereka sendiri apabila mereka ketiadaan pemimpin yang mengurus mereka, ataupun dengan mematuhi perintah wali mereka. Apabila mereka telah mematuhi perintah Allah dengan diri atau harta mereka mengikut kepelbagaian keadaan masing-masing, maka penantian mereka terhadap pulangan semula harta tersebut memberi isyarat seolah-olah mereka tidak memikul tanggungjawab asal yang dibebankan oleh Tuhan mereka! Ini merupakan sangkaan yang dusta dan pandangan yang tidak tepat; kerana kaum Muslimin itulah pihak yang ditujukan taklif syarak, sedangkan imam dalam kewajipan mematuhi hukum-hakam Islam hanyalah seorang individu daripada kalangan manusia—cuma dia dilantik sebagai wakil dalam melaksanakan hukum-hakam tersebut. Apabila tuntutan kewajipan telah tertunai, tiada lagi harapan untuk menuntut ganti balik; dan sekiranya mengalir masuk harta baharu ke dalam baitulmal, maka habuan kaum Muslimin daripadanya ialah persediaan bagi menghadapi keperluan-keperluan pada masa hadapan. Inilah penghujung huraian mengenai topik ini."
+            },
+            {
+              "type": "p",
+              "text": "Sekarang saya katakan pula: Saya tidak menghalang imam daripada meminjam ke atas harta negara sekiranya dia memandang langkah itu dapat menenangkan hati rakyat serta memudahkan jalan memperoleh dana apabila berlakunya sesuatu peristiwa atau serangan mendadak. Apa yang saya kemukakan tadi bukanlah pengharaman terhadap peminjaman, sebaliknya penjelasan tentang apa yang dibenarkan bagi imam melakukannya; urusan itu diserahkan kepada pertimbangan atau penilaian terbaiknya pada permulaan dan pengakhiran setiap urusan. Kesimpulannya: apabila menimpa suatu musibah besar yang penanganannya memerlukan harta, jika di dalam baitulmal ada harta maka keperluannya ditampung daripada harta itu; jika tiada harta di dalam baitulmal maka beban itu turun ke atas harta seluruh kaum Muslimin—apabila keperluan telah tertampung daripada harta mereka, maka selesailah dan putuslah tanggungan serta tuntutannya; dan apabila datang harta baharu kelak, harta yang datang itu disediakan pula untuk bencana-bencana yang akan datang."
+            },
+            {
+              "type": "p",
+              "text": "Jika ditanya: Bukankah para fuqaha telah menyebut bahawa pemilik makanan apabila menemui seorang yang terpaksa (*muḍṭarr*) yang berada dalam kelaparan teruk hampir menemui ajal, pemilik makanan tidak wajib menyerahkan makanan itu tanpa bayaran ganti, sedangkan menyelamatkan nyawa termasuk *farḍ kifāyah* sepanjang masa? Kami menjawab: Masalah tersebut menurut pegangan kami merujuk kepada keadaan apabila orang yang terpaksa itu memiliki harta sama ada di tempat lain atau di tangan; adapun jika dia tidak memiliki apa-apa pun, maka wajib menampung kelaparannya tanpa dia menanggung kewajipan membayar ganti—dan saya tidak mengetahui sebarang khilaf bahawa menampung keperluan golongan terdesak dalam pelbagai kebuluran wajib ke atas orang-orang berada. Manakala apa yang diriwayatkan oleh golongan terdahulu mengenai Rasulullah SAW meminjam ketika keperluan mendesak dan menyegerakan zakat, maka saya tidak menafikan keharusan hal itu, bahkan saya mengharuskan peminjaman apabila keadaan menuntut dan terputusnya sumber dana. Inilah penamat maksud daripada fasal ini, yang merupakan salah satu daripada tiga fasal yang dijanjikan selepas pengukuhan prinsip-prinsip asas."
+            }
+          ],
+          "arabicBlocks": [
             {
               "type": "h3",
               "ar": "فَصْلٌ: خُلُوُّ بَيْتِ المَالِ"
@@ -3151,7 +3118,88 @@ window.FIQH_LAHIB_DATA = {
             {
               "type": "p",
               "ar": "فَإِنْ قِيلَ: قَدْ ذَكَرَ الفُقَهَاءُ أَنَّ مَنْ مَعَهُ طَعَامٌ إِذَا وَجَدَ مُضْطَرًّا إِلَيْهِ وَاقِعًا فِي المَخْمَصَةِ مُشْفِيًا عَلَى الهَلَاكِ، لَمْ يَلْزَمْ مَالِكَ الطَّعَامِ بَذْلُهُ مِنْ غَيْرِ بَدَلٍ، وَإِحْيَاءُ المُهَجِ مِنْ فُرُوضِ الكِفَايَاتِ عَلَى مَجْرَى الأَوْقَاتِ. قُلْنَا: هَذِهِ المَسْأَلَةُ عِنْدَنَا فِيمَا إِذَا كَانَ لِلْمُضْطَرِّ مَالٌ غَائِبٌ أَوْ حَاضِرٌ؛ فَأَمَّا إِذَا كَانَ لَا يَمْلِكُ شَيْئًا فَيَجِبُ سَدُّ جَوْعَتِهِ، مِنْ غَيْرِ التِزَامِهِ عِوَضًا، وَلَا أَعْرِفُ خِلَافًا أَنَّ سَدَّ خَلَّاتِ المُضْطَرِّينَ فِي شَتَّى المَجَاعَاتِ مَحْتُومٌ عَلَى المُوسِرِينَ. وَمَا ذَكَرَهُ الأَوَّلُونَ مِنِ اسْتِسْلَافِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عِنْدَ مَسِيسِ الحَاجَاتِ، وَاسْتِعْجَالِهِ الزَّكَوَاتِ، فَلَسْتُ أُنْكِرُ جَوَازَ ذَلِكَ، وَلَكِنِّي أُجَوِّزُ الِاسْتِقْرَاضَ عِنْدَ اقْتِضَاءِ الحَالِ، وَانْقِطَاعِ الأَمْوَالِ. فَهَذَا نَجَازُ الغَرَضِ مِنْ هَذَا الفَصْلِ، وَهُوَ أَحَدُ الفُصُولِ الثَّلَاثَةِ المَوْعُودَةِ بَعْدَ تَمْهِيدِ الأُصُولِ."
+            }
+          ]
+        },
+        {
+          "id": "r1-s8b",
+          "fihrisNo": 14,
+          "num": "1.8b",
+          "page": 102,
+          "section": "rukun1",
+          "title": "Bab 8 (Fasal 2) — Cukai Berkala (Tawẓīf) ke Atas Hasil Tanaman serta Wakil Imam & Syarat Hakim (Qāḍī)",
+          "titleAr": "البَابُ الثَّامِنُ (الفَصْلُ الثَّانِي): تَوْظِيفُ الأَمْوَالِ عَلَى الغَلَّاتِ وَالقَوْلُ فِي مُسْتَخْلَفِي الإِمَامِ",
+          "status": "complete",
+          "wordCount": 1943,
+          "footnoteNums": [
+            88,
+            89
+          ],
+          "summary": "Fasal Kedua merungkaikan kaedah penetapan cukai berkala (*tawẓīf*) ke atas hasil tanaman dan buah-buahan bagi membiayai pasukan tentera tetap apabila beban pertahanan berterusan, serta ditangguhkan sebaik sahaja baitulmal kembali kukuh. Penutup Bab 8 pula menghuraikan syarat para wakil imam, panglima perang, dan ketegasan syarat ijtihad bagi seorang hakim (*qāḍī*) agar tidak bergantung kepada taklid semata-mata.",
+          "keyPoints": [
+            "**Cukai Berkala Bersyarat:** Penetapan pungutan berkala atas hasil bumi hanya diharuskan sekadar menampung keperluan tentera tetap yang tidak dapat ditampung zakat atau *fay’*, dan gugur apabila baitulmal kembali mencukupi.",
+            "**Para Wakil & Panglima:** Wakil imam dalam urusan ketenteraan dan pentadbiran tempatan wajib memiliki kecekapan (*kifāyah*), amanah dan kepatuhan kepada arahan syarak.",
+            "**Syarat Ijtihad Hakim (Qāḍī):** Al-Juwaynī menegaskan bahawa seorang hakim yang memutuskan pertikaian umat hendaklah mencapai tahap ijtihad dalam hukum kehakiman dan tidak memaksa mujtahid zamannya mengikut taklid."
+          ],
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "Fasal Kedua: Penetapan Cukai Berkala ke Atas Hasil Tanaman bagi Pembiayaan Tentera Tetap"
             },
+            {
+              "type": "p",
+              "text": "Dengan fasal ini sempurnalah maksud bagi sebahagian perkara terdahulu. Iaitu apabila tentera Islam bertambah ramai—maksud saya tentera bergaji tetap yang tersusun dalam daftar ketenteraan—dan membesar pula perbelanjaan sara hidup yang membiayai kecukupan mereka secara berterusan sepanjang masa, sedangkan keluasan wilayah serta banyaknya sempadan dan pos kawalan di pelbagai pelosok tidak dapat berdiri teguh melainkan dengan ramainya anggota bersenjata yang sentiasa bersiap siaga bertempur—lalu imam membahagikan mereka mengikut pelbagai cabang dan tugas serta menyusun mereka pasukan demi pasukan: ada yang ditugaskan membersihkan kawasan negara daripada perompak ganas, ada yang bertugas di dalam negeri bagi mematahkan golongan yang menyimpang daripada jalan kebenaran, ada yang ditempatkan mengawal kubu dan benteng, serta pasukan induk utama yang mengiringi imam dan para panglima tentera di wilayah-wilayah—apabila pentadbiran negara telah sampai ke tahap ini, kebiasaannya apa yang dibelanjakan daripada seperlima harta *ghanīmah* dan *fay’* tidak lagi mampu menampung keperluan asas dan mengekalkan jumlah tentera. Kerana sebagaimana kita berjaya mengalahkan musuh, adakalanya kita pula diuji kekalahan; perang itu silih berganti, dan harta rampasan menurut dasar syarak bukanlah matlamat utama, kerana matlamat sebenar ialah mengikhlaskan diri berjihad demi meninggikan kalimah Allah dan memelihara agama. Justeru, sesebuah negara tidak akan tegak berdiri dengan hanya mengharapkan harta rampasan perang, dan imam mesti berpegang pada tali penyangga yang paling kukuh sepanjang zaman."
+            },
+            {
+              "type": "p",
+              "text": "Oleh itu, saya katakan—dan hanya Allah tempat memohon pertolongan: Tidak dapat tidak mesti ada penetapan cukai dana (*tawẓīf amwāl*) yang dipandang oleh imam mampu menampung perbelanjaan tetap tentera. Apabila imam mengenakan kadar yang ringan daripada hasil yang banyak ke atas hasil tanaman dan buah-buahan, mudah bagi rakyat menanggungnya dan teraturlah kaedah pemerintahan serta keadaannya. Andaikata manusia ketiadaan sultan yang menahan serangan musuh daripada ladang dan ternakan mereka, nescaya mereka memerlukan perbelanjaan berlipat kali ganda daripada apa yang kami isyaratkan itu semata-mata untuk menggajikan pengawal-pengawal bersenjata! Sekiranya orang yang jahil lagi dungu mengingkari perkara itu, kami katakan: Adakah engkau mengingkari bahawa apa yang disebutnya itu merupakan pandangan yang paling tepat? Jika dia berdegil dan mendakwa sebaliknya, saya tinggalkan dia bersama dakwaannya itu—kerana tidak akan berjaya sama sekali seorang *muqallid* yang mengikut hawa nafsunya dalam ber-*taqlīd*."
+            },
+            {
+              "type": "p",
+              "text": "Sebaliknya, jika dia mengakuinya, maka telah tetap bahawa persiapan dengan jumlah tentera dan kelengkapan yang maksimum merupakan kewajipan mutlak yang tidak memadai sekadar mengharapkan harta rampasan perang—dan sudah sedia maklum bahawa sekiranya kita dikejutkan oleh bencana perang, nescaya kita terpaksa memerah kantung harta rakyat demi menolak serangan musuh. Jika ditanya: Perkara ini tidak pernah berlaku pada zaman Khulafa al-Rasyidin! Kami menjawab: Apabila meluasnya keperluan dan bertambahnya perbelanjaan khusus negara, Amirul Mukminin Umar RA mengambil langkah menetapkan *kharāj* (cukai tanah) dan cukai kemudahan ke atas tanah-tanah Iraq [88]. Perkara yang kami sebutkan ini ialah prinsip menyeluruh yang jauh sumber penggaliannya daripada kes-kes terpencil, terbit daripada kesaksian-kesaksian yang putus lagi pasti daripada kaedah induk syariah; apabila timbul keperluan mendesak dan terbukti keadaan darurat dalam memelihara negara kepada bantuan dana yang mengalir berterusan—sedangkan jika imam memilih tokoh-tokoh berada tertentu secara individu nescaya hal itu mencetuskan rasa dengki dalam hati dan sangkaan buruk dalam sanubari—maka apabila ditetapkan ke atas buah-buahan dan hasil tanaman suatu kadar yang ringan, ia menjadi jalan yang diredai dalam memelihara tentera dan rakyat."
+            },
+            {
+              "type": "p",
+              "text": "Kemudian, sekiranya datang harta rampasan perang (*maghānim*) dan baitulmal kembali kukuh dengan bahagian seperlimanya hingga berat sangkaan akan berkekalannya kecukupan dana ke suatu tempoh yang dijangkakan, maka hendaklah imam menggugurkan cukai-cukai berkala tersebut ketika itu; kerana ia bukanlah kewajipan tetap yang dinaskan (*tawqīfiyyah*) dan bukan pula kadar yang ditentukan syarak secara kekal, sebaliknya kami memandangnya berdasarkan penelitian terhadap maslahat-maslahat menyeluruh. Justeru, bilamana baitulmal telah kukuh dan mencukupi, imam menggugurkan serta memaafkan apa yang pernah dikutipnya; dan apabila kembali tanda-tanda keperluan mendesak, imam menghidupkan semula kaedahnya. Fasal yang saya huraikan dengan panjang lebar ini menoleh kembali kepada perkara yang telah saya sebutkan dahulu tentang penyimpanan dana: saya tidak sekali-kali membenarkan imam menghulurkan tangannya ke atas harta umat Islam semata-mata untuk membina bilik simpanan di setiap penjuru, mengumpul timbunan harta dan perbendaharaan, serta bermegah dengan kemewahan dan keangkuhan; sebaliknya dia hanya menyalurkan untuk keperluan perbelanjaan yang berterusan sepanjang masa mengikut apa yang telah kami gariskan. Semoga Allah merahmati insan yang menelaah fasal ini lalu bersikap adil dan saksama, tidak terikat membabi-buta pada jalan kebiasaan lamanya, dan tidak pula bertindak melampau; kerana apa yang termuat dalam fasal ini merupakan jalan yang paling lurus dan laluan paling tepat menuju hakikat kebenaran."
+            },
+            {
+              "type": "h3",
+              "text": "Perihal Para Wakil Imam, Panglima Perang & Syarat Ijtihad Hakim (Qāḍī)"
+            },
+            {
+              "type": "p",
+              "text": "Tidak mungkin bagi imam mengendalikan sendiri segala urusan penting kaum Muslimin di seluruh wilayah yang telah melebar segenap penjurunya; tiada jalan lain baginya selain melantik wakil dan pengganti dalam pelaksanaan hukum-hakamnya. Namun tugas yang tidak boleh digantikan oleh sesiapa pun daripadanya ialah menelaah dan mengawasi induk segala urusan (*muṭāla‘āt kulliyyāt al-umūr*). Sekiranya dia menyerahkan pengawasan induk itu kepada orang lain dengan niat untuk tidak lagi memeriksa dan menyiasat—walaupun diserahkan kepada seorang yang dipercayai serta diarahkan supaya rajin menyiasat—lalu dia memilih untuk menyendiri beribadah kepada Allah, menjauhkan diri daripada meneliti urusan umat, serta memilih kesenangan, kemewahan, dan ketenangan, maka perbuatan itu tidak harus sama sekali; dia bakal dipertanggungjawabkan dengan hak umat pada hari kiamat, dituntut, dicela, dan dihukum, malah jika dia berlarutan demikian boleh berakhir dengan hukum kefasikan (*tafsīq*)."
+            },
+            {
+              "type": "p",
+              "text": "Justeru, jawatan imam menuntut pelaksanaannya terhadap pengawasan umum ke atas hak-hak rakyat dan para wakil yang dilantik memerintah mereka sepanjang masa. Adapun perincian urusan, apa yang diuruskan sendiri oleh imam maka itulah asasnya; manakala urusan yang dilantik padanya seorang wakil yang cekap, berdikari, berupaya menangkis bahaya, serta sentiasa peka dalam tugas yang diserahkan kepadanya, maka pelantikan wakil dalam perincian tugas itu adalah harus tanpa khilaf. Seterusnya, bidang yang diwakilkan itu terbahagi kepada dua: pertama, urusan khusus yang matlamatnya terkandung dalam peraturan yang diterangkan oleh imam serta garis panduan yang ditetapkannya, lalu imam memeteraikan watikah pelantikan (*mansyūr*) mengikut kandungannya dan dijadikan perlembagaan kerja (*dustūr*) oleh pegawai yang dilantik; dan kedua, urusan umum yang tersebar kes-kesnya dalam kalangan rakyat, yang maksudnya tidak dapat dikawal oleh peraturan bertulis atau watikah yang tersusun rapi."
+            },
+            {
+              "type": "p",
+              "text": "Adapun urusan khusus, ia seperti memungut zakat dan hasil cukai galian; sesiapa yang dilantik imam untuk sesuatu tugas daripada jenis ini, hendaklah dia menghimpunkan dua sifat: pertama, pemeliharaan diri dan kepatuhan agama; dan kedua, keberanian serta kecekapan yang layak bagi tugas yang dipikul dan dikendalikannya. Tidak disyaratkan dia menjadi seorang mujtahid yang mencapai martabat mufti, kerana imam menetapkan baginya kadar nisab dan zakat. Termasuk dalam jenis ini juga penyerahan tugas memimpin bala tentera ke negeri-negeri kafir: hendaklah terhimpun pada orang yang dikalungkan amanah ini sifat amanah, ketegasan, dan keberanian; hendaklah dia terdiri daripada tokoh yang telah ditempa pengalaman dan dididik oleh pelbagai medan hidup, tidak dilambatkan daripada merebut peluang oleh sifat pengecut apabila peluang terbuka, bahkan menyambar pada saat peluang tiba persis dengan burung helang (*ṣaqr*) yang menjunam menyambar mangsanya; dan hendaklah dia arif tentang tipu daya peperangan serta disukai tenteranya, bukannya dibenci kerana terlalu bengis."
+            },
+            {
+              "type": "p",
+              "text": "Adapun urusan yang bersifat umum dan tidak dapat dibatasi maksudnya dengan arahan bertulis, ia seperti bidang kehakiman (*al-qaḍā’*) dan duduk memutuskan pertikaian antara pihak-pihak yang bertelingkah—yang turut berkait dengannya urusan harta dan darah, penjatuhan hukuman ke atas penceroboh, menegakkan keadilan dan pembelaan, serta mencegah tindakan melangkaui jalan kezaliman. Ini merupakan tugas serta amalan paling agung, lalu menuntut daripada penyandangnya sifat-sifat kesempurnaan yang akan kami jelaskan: antaranya ialah beragama, amanah, menyelimuti diri dengan jubah ketaatan agama, berpegang teguh dengan sebab-sebab amanah dan pemeliharaan maruah, akal yang matang lagi tajam, pandangan yang tepat lagi benar, serta pancaindera pendengaran dan penglihatan."
+            },
+            {
+              "type": "p",
+              "text": "Seterusnya, mazhab Imam Muhammad bin Idris al-Syafi'i RA menetapkan bahawa syarat menduduki kerusi kehakiman antara hamba Allah ialah menghimpunkan sifat-sifat ijtihad; manakala Abu Hanifah rahimahullah tidak mensyaratkan perkara itu [89]. Para fuqaha menyebut masalah ini tergolong dalam bab-bab yang bersifat sangkaan (*maẓnūnāt*); namun pandangan yang saya pilih secara pasti (*qaṭ‘ī*) ialah wajib mensyaratkan ijtihad! Saya akan menjelaskan jalan ketepatan dalam perkara ini dengan mengemukakan satu kaedah induk yang amat besar manfaatnya dalam hukum-hakam ijtihad, lalu saya katakan—dan hanya ke atas kemudahan daripada-Nya tempat bersandar: Seorang *muqallid* mempunyai suatu bentuk penelitian dalam menentukan tokoh yang ditaklidinya, dan tidak harus baginya bertaklid kepada mana-mana mufti yang disukainya sesuka hati dalam keadaan mazhab-mazhab saling berbeza serta pendapat dan tuntutan hukum saling berjauhan—bagaimanakah harus memilih sesuka hati antara mengambil mazhab yang mengharamkan dengan mazhab yang menghalalkan? Sama sekali tidak tergambar keharusan menempuh jalan demikian!"
+            },
+            {
+              "type": "p",
+              "text": "Justeru, sesiapa daripada kalangan *muqallid* yang berpandangan bahawa mazhab al-Syafi'i lebih unggul dan jalannya lebih jelas berdasarkan prinsip-prinsip umum yang diyakininya, maka dia tidaklah meyakini—jika dia mempunyai sekelumit akal—bahawa imamnya itu wajib maksum daripada ketergelinciran; bahkan tiada yang maksum melainkan para nabi! Dalam setiap masalah yang berlaku, seorang *muqallid* tetap menganggap ada kemungkinan imamnya tersilap dalam maksud masalah itu dan kebenaran berada di pihak ulama yang menyalahinya; cuma yang lebih kuat pada sangkaannya mengikut kadar ilmu dan kefahamannya ialah imamnya lebih layak mencapai kebenaran dalam majoriti masalah—inilah batas tertinggi yang berlegar dalam sanubarinya. Apabila seorang hakim itu bertaraf mujtahid, tiada syak bahawa dia membuatkan pihak-pihak yang bertikai di hadapan majlisnya tunduk mengikut keputusannya, bukannya dia yang mengikut mereka; kerana mewajibkannya mengikut pihak-pihak yang berselisih di atas kepelbagaian mazhab akan mencetuskan percanggahan yang mustahil ditunaikan. Jawatan wilayah kehakiman sememangnya menuntut agar pemerintah itu menjadi pihak yang diikuti tanpa dapat dielakkan, kerana dia mengatasi mereka dengan jawatan wilayah tersebut dan kemudian dengan kepimpinannya dalam agama; sekiranya dia membawa seorang mujtahid lain tunduk mengikut keputusannya, sebabnya ialah walaupun mujtahid itu setaraf dengannya dalam ijtihad, hakim tersebut mengatasi mereka dengan kuasa wilayah kehakimannya."
+            },
+            {
+              "type": "p",
+              "text": "Sebaliknya, jika kita mengandaikan hakim itu seorang *muqallid*: sekiranya dia bertaklid kepada imam zamannya, maka dia sebenarnya memaksa para mujtahid zaman itu tunduk kepada fatwa tokoh yang ditaklidinya, padahal sandaran dan pegangannya hanyalah ijtihad lemah orang awam yang dengannya dia memilih tokoh ikutan tersebut—seolah-olah dia memaksa para mujtahid tunduk kepada hukum pandangannya yang lemah! Ini merupakan perkara mustahil yang tidak tersembunyi kebatilannya bagi sesiapa yang berilmu. Jika hakim itu bertaklid kepada sebahagian imam terdahulu yang telah wafat, maka *taqlīd*-nya itu lebih lemah lagi; kerana dia sekadar berkeyakinan secara umum tanpa perincian bahawa tokoh yang ditaklidinya lebih utama daripada yang lain, lalu terhimpunlah di atas kelemahan penelitian umumnya kelemahan berganda dalam perincian setiap masalah—maka bagaimanakah teratur memaksa para imam kaum Muslimin tunduk kepada penelitian seorang *muqallid* dalam memilih pihak yang ditaklidinya?! Perkara yang memantapkan hakikat ini ialah bahawa penelitian seorang *muqallid* dalam menentukan seorang imam bukanlah penelitian yang hakiki; bagaimanakah dapat meneliti orang yang tiada kepakaran? Justeru, ia adalah penelitian yang jalannya semata-mata darurat (untuk dirinya sendiri) kerana tanpanya akan bertembung baginya hukum haram dan halal; sedangkan apa yang berjalan atas dasar darurat, sifatnya mestilah khusus bagi orang yang berada dalam darurat itu sahaja dan tidak melampaui kepada orang lain—sama seperti keharusan memakan bangkai yang hanya terkhusus bagi orang yang nyata daruratnya!"
+            },
+            {
+              "type": "p",
+              "text": "Inilah pendapat saya mengenai pensyaratan ijtihad bagi orang yang menduduki kerusi memutuskan pertikaian antara hamba Allah. Sekalipun para fuqaha menggolongkan masalah ini dalam perkara *maẓnūnāt*, namun saya tidak mengetahui sebarang khilaf dalam kalangan kaum Muslimin bahawa syaratnya tetap mesti orang yang dilantik untuk memutuskan pertikaian dan perbicaraan itu ialah seorang yang cerdas, menonjol berbanding masyarakat awam yang jahil, serta terbilang dalam kalangan orang-orang yang bijaksana. Dia wajib memahami peristiwa kes yang dihadapkan kepadanya mengikut hakikat sebenarnya, peka mengenal pasti punca kerumitan dan tempat kemusykilan padanya, kemudian memilih seorang mufti dan meyakini bahawa kata-kata mufti itu pada hak dirinya setaraf dengan sabda Rasulullah SAW pada hak generasi yang hidup sezaman dengan Baginda—lalu dia menjadikannya ikutan dan teladan. Sebaliknya, jika dia sendiri tidak memahami kes yang dibicarakan, maka bagaimanakah hukumnya boleh berkuat kuasa padanya?! Tiada sesuatu pun di alam ciptaan Allah yang lebih memalukan daripada seorang yang menduduki kerusi hakim, yang sekiranya dia ingin menceritakan kembali kes yang telah dijatuhkannya hukuman, dia tidak mampu menggambarkannya!"
+            }
+          ],
+          "arabicBlocks": [
             {
               "type": "h3",
               "ar": "الفَصْلُ الثَّانِي: تَوْظِيفُ الأَمْوَالِ عَلَى الغَلَّاتِ وَالثَّمَرَاتِ"
@@ -3232,7 +3280,7 @@ window.FIQH_LAHIB_DATA = {
       "subtopics": [
         {
           "id": "r2-s1",
-          "fihrisNo": 13,
+          "fihrisNo": 15,
           "num": "2.1",
           "page": 107,
           "title": "Bab 1 (Rukun 2) — Gambaran Luputnya Syarat Kelayakan dalam Kepimpinan (Inkhirām al-Ṣifāt)",
@@ -3369,7 +3417,7 @@ window.FIQH_LAHIB_DATA = {
         },
         {
           "id": "r2-s2",
-          "fihrisNo": 14,
+          "fihrisNo": 16,
           "num": "2.2",
           "page": 111,
           "title": "Bab 2 (Rukun 2) — Penguasaan Pemerintah Berkuasa Penuh (al-Mustaẓhir bi al-Syawkah), Nasihat kepada Niẓām al-Mulk & Isu Haji",
@@ -3790,7 +3838,7 @@ window.FIQH_LAHIB_DATA = {
         },
         {
           "id": "r2-s3",
-          "fihrisNo": 15,
+          "fihrisNo": 17,
           "num": "2.3",
           "page": 132,
           "title": "Bab 3 (Rukun 2) — Zaman Kekosongan Sepenuhnya daripada Pemerintah (Syughūr al-Dahr min Wālī) dan Peranan Ulama serta Masyarakat",
@@ -3892,7 +3940,7 @@ window.FIQH_LAHIB_DATA = {
       "subtopics": [
         {
           "id": "r3-s1",
-          "fihrisNo": 16,
+          "fihrisNo": 18,
           "num": "3.1",
           "page": 137,
           "title": "Martabat 1 — Zaman Mempunyai Para Mufti Mujtahid & Enam Syarat Utama Mufti",
@@ -4120,7 +4168,7 @@ window.FIQH_LAHIB_DATA = {
         },
         {
           "id": "r3-s2",
-          "fihrisNo": 17,
+          "fihrisNo": 19,
           "num": "3.2",
           "page": 145,
           "title": "Martabat 2 — Ketiadaan Mujtahid Namun Kekal Pewaris Mazhab (Naqalat al-Madhāhib)",
@@ -4232,7 +4280,7 @@ window.FIQH_LAHIB_DATA = {
         },
         {
           "id": "r3-s3",
-          "fihrisNo": 18,
+          "fihrisNo": 20,
           "num": "3.3",
           "page": 149,
           "title": "Martabat 3 (Bhg. I) — Ketiadaan Mufti & Hilangnya Mazhab Namun Usul Syariah Kekal: Thaharah & Solat",
@@ -4416,7 +4464,7 @@ window.FIQH_LAHIB_DATA = {
         },
         {
           "id": "r3-s4",
-          "fihrisNo": 19,
+          "fihrisNo": 21,
           "num": "3.4",
           "page": 161,
           "title": "Martabat 3 (Bhg. II) — Zaman Kekosongan Mazhab dalam Puasa, Makanan, Zakat, Muamalat, Munakahat & Hudud (al-Umūr al-‘Aliyyah)",
@@ -4621,7 +4669,7 @@ window.FIQH_LAHIB_DATA = {
         },
         {
           "id": "r3-s5",
-          "fihrisNo": 20,
+          "fihrisNo": 22,
           "num": "3.5",
           "page": 175,
           "title": "Martabat 4 & Khatimah — Zaman Ketiadaan Usul Syariah & Penutup Kitab al-Ghiyāthī",
