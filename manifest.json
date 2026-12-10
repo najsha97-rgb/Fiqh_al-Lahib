@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Fiqh al-Lahīb · فِقْهُ اللَّاهِبِ (Tahzīb al-Ghiyāthī)",
+  "short_name": "Fiqh al-Lahīb",
+  "description": "Aplikasi Web Progresif (PWA) Dwibahasa Arab-Melayu bagi kitab Fiqh al-Lahīb (Tahzīb Ghiyāth al-Umam fī Iltiyāth al-Ẓulam) karya Imām al-Ḥaramayn al-Juwaynī, tahzīb Asy-Syeikh Muḥammad Aḥmad al-Rāsyid raḥimahullāh.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f3",
+  "theme_color": "#14532d",
+  "lang": "ms",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
