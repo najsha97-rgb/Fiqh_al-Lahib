@@ -610,6 +610,40 @@
     });
   }
 
+  function getFootnoteByNum(num) {
+    return (DATA.footnotes || []).find(f => f.num === num) || null;
+  }
+
+  function renderSubtopicFootnotesHtml(st) {
+    const seen = new Set();
+    const items = [];
+    (st.footnoteNums || []).forEach(n => {
+      if (seen.has(n)) return;
+      seen.add(n);
+      const fn = getFootnoteByNum(n);
+      if (fn) items.push(fn);
+    });
+    if (!items.length) return '';
+    return `
+      <aside class="subtopic-footnotes" aria-labelledby="subfn-title-${escHtml(st.id)}">
+        <div class="subtopic-footnotes-head">
+          <h3 id="subfn-title-${escHtml(st.id)}" class="subtopic-footnotes-title">
+            ${svgIcon('i-file', 'ic ic-sm')} Nota Kaki Takhrij · Subtopik ${escHtml(st.num)}
+          </h3>
+          <span class="subtopic-footnotes-count">${items.length} catatan</span>
+        </div>
+        <ol class="subtopic-footnotes-list" role="list">
+          ${items.map(fn => `
+            <li class="subtopic-fn-item" id="subfn-${escHtml(st.id)}-${fn.num}">
+              <span class="subtopic-fn-badge">[${fn.num}]</span>
+              <div class="subtopic-fn-text">${formatMalayText(fn.text)}</div>
+            </li>
+          `).join('')}
+        </ol>
+      </aside>
+    `;
+  }
+
   function renderSubtopicBlockHtml(ch, st) {
     const blocksHtml = st.blocks.map((b, bi) => {
       const ab = st.arabicBlocks[bi] || { type: b.type, ar: '' };
@@ -684,6 +718,7 @@
           ` : ''}
         </div>
         <div class="subtopic-blocks">${blocksHtml}</div>
+        ${renderSubtopicFootnotesHtml(st)}
         ${isScaffold ? `
           <div class="scaffold-note">
             <strong>Status Struktur PWA:</strong> Entri Fihris #${st.fihrisNo} (hlm. ${st.page}) telah dipetakan daripada <code>FIHRIS_FIQH_AL_LAHIB.md</code> dan sedia menerima pengisian teks penuh Arab (bertasykil), terjemahan Melayu terselaras, serta nota kaki takhrij daripada <code>sumber_arab/bilingual_data/</code>.
