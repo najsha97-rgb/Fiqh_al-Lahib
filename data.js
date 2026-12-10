@@ -7,7 +7,7 @@ window.FIQH_LAHIB_DATA = {
     "author": "Imām al-Ḥaramayn al-Juwaynī · Tahzīb Muḥammad Aḥmad al-Rāsyid",
     "publisher": "Web-PWA Dwibahasa Arab-Melayu · Kebajikan & Pengajian Ilmu (Naskhah 2002)",
     "credit": "Suntingan dan susunan web-PWA oleh: @Nagieb.SY",
-    "totalWords": 63085,
+    "totalWords": 63098,
     "totalFootnotes": 127,
     "totalSubtopics": 22,
     "totalQuotes": 20,
@@ -250,6 +250,7 @@ window.FIQH_LAHIB_DATA = {
           "status": "complete",
           "summary": "Memaparkan halaman judul asal kitab *Ghiyath al-Umam fi Iltiyath al-Zulam* karya Imam al-Haramayn al-Juwayni yang ditahkik oleh Prof. Dr. 'Abd al-'Azim al-Dib dan dimurnikan oleh Muhammad Ahmad al-Rashid, serta epigraf simbolik *Lawhah al-Ghilaf*.",
           "keyPoints": [
+            "Epigraf kulit hadapan asal oleh Muḥammad Aḥmad al-Rāsyid: *«Jamratun ... fī miḥrābi qalbī ... lahibat»* (Sebutir bara api di dalam mihrab hatiku menyala membara).",
             "Etimologi judul *Ghiyath al-Umam fi Iltiyath al-Zulam*: manhaj penyelamat umat apabila kegelapan melanda ketika ketiadaan imam, mufti, dan ulama.",
             "Usaha tahkik kritis oleh Prof. Dr. 'Abd al-'Azim al-Dib serta penyusunan tahzib oleh Muhammad Ahmad al-Rashid bagi memudahkan penuntut ilmu.",
             "Epigraf *Lawhah al-Ghilaf* oleh Muhammad Ahmad al-Rashid yang memadukan seni fotografi mihrab Sanaa dengan mesej keteguhan ijtihad dan pemisahan antara iman dengan kekufuran di medan jihad."
@@ -258,7 +259,7 @@ window.FIQH_LAHIB_DATA = {
             1,
             2
           ],
-          "wordCount": 237,
+          "wordCount": 250,
           "blocks": [
             {
               "type": "h3",
@@ -279,6 +280,10 @@ window.FIQH_LAHIB_DATA = {
             {
               "type": "p",
               "text": "Al-Muqaddimat (Kata Pengantar).\nDengan nama Allah Yang Maha Pemurah lagi Maha Penyayang.\n*Lawhah al-Ghilaf* (Lukisan Kulit Kitab):"
+            },
+            {
+              "type": "quote",
+              "text": "*Epigraf Kulit Hadapan:* \"Sebutir bara api... di dalam mihrab hatiku... ia menyala membara.\""
             },
             {
               "type": "quote",
@@ -305,6 +310,10 @@ window.FIQH_LAHIB_DATA = {
             {
               "type": "p",
               "ar": "المُقَدِّمَاتُ\nبِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيمِ\nلَوْحَةُ الغِلَافِ:"
+            },
+            {
+              "type": "quote",
+              "ar": "عَلَى الغِلَافِ الأَمَامِيِّ: «جَمْرَةٌ ... فِي مِحْرَابِ قَلْبِي ... لَهِبَتْ»."
             },
             {
               "type": "quote",
