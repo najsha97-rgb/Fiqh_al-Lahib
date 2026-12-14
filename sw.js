@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fiqh-al-lahib-v10-drawer-tts3';
+const CACHE_NAME = 'fiqh-al-lahib-v10-drawer-tts5';
 const CORE_ASSETS = [
   './',
   './index.html',
