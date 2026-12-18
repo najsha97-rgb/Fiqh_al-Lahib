@@ -1190,7 +1190,7 @@
           <img src="${escHtml(COVER_LIGHTBOX_ITEM.src)}" alt="${escHtml(COVER_LIGHTBOX_ITEM.alt)}" width="864" height="1152" class="m0-ghilaf-img" decoding="async" />
         </button>
         <figcaption class="m0-ghilaf-caption">
-          <span class="m0-ghilaf-kicker">Ilustrasi Kulit Kitab · Lawḥah al-Ghilāf</span>
+          <span class="m0-ghilaf-kicker">Ilustrasi Kulit Buku · Lawḥah al-Ghilāf</span>
           <p class="m0-ghilaf-ar" lang="ar" dir="rtl">«جَمْرَةٌ ... فِي مِحْرَابِ قَلْبِي ... لَهِبَتْ»</p>
           <p class="m0-ghilaf-desc">Ilustrasi bara ijtihad di dalam mihrab batu berukir Yaman (rujukan seni bina Lapangan Terbang Sanaa) dengan kontras malam dan fajar kebenaran (<em>al-mufāṣalah</em>). Nota: ilustrasi digital terkurasi berpandukan huraian pengarang pada hlm. 1 &amp; hlm. 6.</p>
           <button type="button" class="m0-ghilaf-zoom-btn" data-open-cover-lightbox>Zum Ilustrasi Penuh</button>
@@ -1206,7 +1206,7 @@
           <img src="${escHtml(COVER_LIGHTBOX_ITEM.src)}" alt="${escHtml(COVER_LIGHTBOX_ITEM.alt)}" width="864" height="1152" class="summary-cover-img" />
         </button>
         <div class="summary-cover-body">
-          <div class="module-num">Lawḥah al-Ghilāf · Epigraf Kulit Kitab</div>
+          <div class="module-num">Lawḥah al-Ghilāf · Epigraf Kulit Buku</div>
           <h3>Bara Ijtihad di Dalam Mihrab Yaman</h3>
           <p class="summary-cover-ar" lang="ar" dir="rtl">«جَمْرَةٌ ... فِي مِحْرَابِ قَلْبِي ... لَهِبَتْ»</p>
           <p class="chapter-sum-overview">Ilustrasi terkurasi berpandukan catatan pengarang pada hlm. 1 &amp; hlm. 6: bara api ijtihad di dalam mihrab seni bina Lapangan Terbang Sanaa dengan kontras malam dan fajar pemisahan (<em>al-mufāṣalah</em>) antara keimanan dan kekufuran.</p>
@@ -1308,6 +1308,12 @@
         <ul>
           ${p.actionKeys.map(k => `<li>${formatRichSnippet(k)}</li>`).join('')}
         </ul>
+      </div>
+      <div class="doc-download-row" style="margin-top:0.25rem;">
+        <a href="./Gagasan_Ummah_Fadhilah_Kuasa_Nasional_dan_PBI.pdf" target="_blank" rel="noopener" class="doc-pill-btn gold">
+          ${svgIcon('i-file', 'ic ic-sm')}
+          <span><strong>Dokumen Am PDF (.pdf · 425 KB)</strong><small>Gagasan Ummah Fadhilah, Kuasa Nasional &amp; Peradaban Baru Islam</small></span>
+        </a>
       </div>
       <div class="panel-footer-nav panel-footer-modal">
         <button type="button" class="ctrl-btn" id="peradabanHomeBtn" title="Tutup &amp; Kembali ke Paparan Utama (Home)" aria-label="Kembali ke Paparan Utama (Home)">

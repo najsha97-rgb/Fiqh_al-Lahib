@@ -245,7 +245,7 @@ window.FIQH_LAHIB_DATA = {
           "num": "M.0",
           "page": 3,
           "section": "muqaddimat",
-          "title": "Kulit Kitab, Muka Tajuk & Epigraf Lawhah al-Ghilaf",
+          "title": "Kulit Buku, Muka Tajuk & Epigraf Lawhah al-Ghilaf",
           "titleAr": "صَفْحَةُ العُنْوَانِ وَلَوْحَةُ الغِلَافِ",
           "status": "complete",
           "summary": "Memaparkan halaman judul asal kitab *Ghiyath al-Umam fi Iltiyath al-Zulam* karya Imam al-Haramayn al-Juwayni yang ditahkik oleh Prof. Dr. 'Abd al-'Azim al-Dib dan dimurnikan oleh Muhammad Ahmad al-Rashid, serta epigraf simbolik *Lawhah al-Ghilaf*.",
@@ -279,7 +279,7 @@ window.FIQH_LAHIB_DATA = {
             },
             {
               "type": "p",
-              "text": "Al-Muqaddimat (Kata Pengantar).\nDengan nama Allah Yang Maha Pemurah lagi Maha Penyayang.\n*Lawhah al-Ghilaf* (Lukisan Kulit Kitab):"
+              "text": "Al-Muqaddimat (Kata Pengantar).\nDengan nama Allah Yang Maha Pemurah lagi Maha Penyayang.\n*Lawhah al-Ghilaf* (Lukisan Kulit Buku):"
             },
             {
               "type": "quote",
@@ -354,7 +354,7 @@ window.FIQH_LAHIB_DATA = {
             },
             {
               "type": "p",
-              "text": "Ketika menyusun kitabku dalam bidang *Usul al-Ifta' wa al-Ijtihad*, daya kreativiti al-Juwayni yang berulang kali memikat telah mendorongku untuk memohon bantuan serta pertolongan daripada karya beliau dalam banyak persoalan yang rumit. Akhirnya, selepas melalui pelbagai usaha ijtihad, ternyata jelas kepadaku bahawa mazhab politik dan dakwah al-Juwayni yang dikemukakan dalam *al-Ghiyathi* ialah aliran para fuqaha yang paling hampir dengan pemikiran Islam kontemporari serta fiqh dakwah berasaskan pengalaman yang dicapai oleh penderitaan para da'i pada hari ini. Malah, terdapat banyak kesepakatan dan persamaan, meskipun terdapat beberapa pandangan yang agak asing bagi citarasa dakwah serta politik semasa yang beliau tergelincir ke arahnya dalam keadaan alpa daripada kesedaran fiqhnya—sehingga mewajibkan aku membuat pembetulan ke atas beliau melalui beberapa catatan nota kaki, seperti pendapat beliau mengenai sahnya ikatan baiah oleh seorang pemilih sahaja apabila wujud individu yang berkelayakan untuk jawatan imam [3]. Hal sedemikian ialah ketergelinciran yang tidak terlepas daripadanya mana-mana ahli fiqh pun, namun ia tidak sedikit pun mencacatkan kedudukan catatan agung ini ataupun menjejaskan kebenaran beliau yang amat banyak. Sesungguhnya beliau amat berani dalam isu kepimpinan (*al-Imamah*), berterus terang menyeru kepada perubahan terhadap para penguasa yang lemah, dan memadailah inovasi ilmiah ini sebagai bukti keunggulannya."
+              "text": "Ketika menyusun bukuku dalam bidang *Usul al-Ifta' wa al-Ijtihad*, daya kreativiti al-Juwayni yang berulang kali memikat telah mendorongku untuk memohon bantuan serta pertolongan daripada karya beliau dalam banyak persoalan yang rumit. Akhirnya, selepas melalui pelbagai usaha ijtihad, ternyata jelas kepadaku bahawa mazhab politik dan dakwah al-Juwayni yang dikemukakan dalam *al-Ghiyathi* ialah aliran para fuqaha yang paling hampir dengan pemikiran Islam kontemporari serta fiqh dakwah berasaskan pengalaman yang dicapai oleh penderitaan para da'i pada hari ini. Malah, terdapat banyak kesepakatan dan persamaan, meskipun terdapat beberapa pandangan yang agak asing bagi citarasa dakwah serta politik semasa yang beliau tergelincir ke arahnya dalam keadaan alpa daripada kesedaran fiqhnya—sehingga mewajibkan aku membuat pembetulan ke atas beliau melalui beberapa catatan nota kaki, seperti pendapat beliau mengenai sahnya ikatan baiah oleh seorang pemilih sahaja apabila wujud individu yang berkelayakan untuk jawatan imam [3]. Hal sedemikian ialah ketergelinciran yang tidak terlepas daripadanya mana-mana ahli fiqh pun, namun ia tidak sedikit pun mencacatkan kedudukan catatan agung ini ataupun menjejaskan kebenaran beliau yang amat banyak. Sesungguhnya beliau amat berani dalam isu kepimpinan (*al-Imamah*), berterus terang menyeru kepada perubahan terhadap para penguasa yang lemah, dan memadailah inovasi ilmiah ini sebagai bukti keunggulannya."
             },
             {
               "type": "p",
@@ -588,7 +588,7 @@ window.FIQH_LAHIB_DATA = {
             },
             {
               "type": "p",
-              "text": "Antara metodologi beliau juga ialah membataskan penulisan kepada gagasan baharu serta tidak mengulang-ulang riwayat pendapat sarjana terdahulu; beliau tidak mencatatkan dalam kitabnya melainkan idea asli yang belum pernah didahului oleh sesiapa pun dan tidak bersesak-sesak dengan karya orang lain. Apabila tidak dapat dielakkan daripada menyebut pendapat terdahulu, penyampaiannya dibuat sekadar sebagai batu loncatan kepada tajuk utamanya serta secara ringkas sahaja. Beliau membidas hebat golongan yang hanya mengisi kitab-kitab mereka dengan kalam orang terdahulu sambil berkata: *\"Kami tidak menyusun kitab kami ini untuk tujuan sedemikian, kerana karangan orang-orang silam dan penulisan generasi yang telah berlalu sudah sarat dengan himpunan sedemikian; sedangkan kebanyakan orang yang bergelar pengarang pada zaman yang cetek ini hanya memadai dengan menyusun bab-bab dan mengatur sebuah kitab yang memuatkan kata-kata orang terdahulu serta ilmu golongan yang telah pergi.\"* Kitab ini juga bersih sama sekali daripada pemesongan tajuk (*al-istitrad*), kerana pembahagiannya yang rapi, penyusunan babnya yang teratur, serta pecahan cabangnya yang teliti tidak memberi ruang kepada pemesongan—kecuali pada topik ijmak yang dibahas dengan panjang lebar dan mendalam oleh Imam al-Haramayn."
+              "text": "Antara metodologi beliau juga ialah membataskan penulisan kepada gagasan baharu serta tidak mengulang-ulang riwayat pendapat sarjana terdahulu; beliau tidak mencatatkan dalam kitabnya melainkan idea asli yang belum pernah didahului oleh sesiapa pun dan tidak bersesak-sesak dengan karya orang lain. Apabila tidak dapat dielakkan daripada menyebut pendapat terdahulu, penyampaiannya dibuat sekadar sebagai batu loncatan kepada tajuk utamanya serta secara ringkas sahaja. Beliau membidas hebat golongan yang hanya mengisi kitab-kitab mereka dengan kalam orang terdahulu sambil berkata: *\"Kami tidak menyusun buku kami ini untuk tujuan sedemikian, kerana karangan orang-orang silam dan penulisan generasi yang telah berlalu sudah sarat dengan himpunan sedemikian; sedangkan kebanyakan orang yang bergelar pengarang pada zaman yang cetek ini hanya memadai dengan menyusun bab-bab dan mengatur sebuah kitab yang memuatkan kata-kata orang terdahulu serta ilmu golongan yang telah pergi.\"* Kitab ini juga bersih sama sekali daripada pemesongan tajuk (*al-istitrad*), kerana pembahagiannya yang rapi, penyusunan babnya yang teratur, serta pecahan cabangnya yang teliti tidak memberi ruang kepada pemesongan—kecuali pada topik ijmak yang dibahas dengan panjang lebar dan mendalam oleh Imam al-Haramayn."
             },
             {
               "type": "p",
@@ -4767,7 +4767,7 @@ window.FIQH_LAHIB_DATA = {
     },
     {
       "num": 2,
-      "text": "Catatan kulit kitab *Fiqh al-Lahib (Tahzib al-Ghiyathi)* hasil rekaan serta fotografi pengarang sendiri di Lapangan Terbang Sanaa, Yaman."
+      "text": "Catatan kulit buku *Fiqh al-Lahib (Tahzib al-Ghiyathi)* hasil rekaan serta fotografi pengarang sendiri di Lapangan Terbang Sanaa, Yaman."
     },
     {
       "num": 3,
