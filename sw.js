@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fiqh-al-lahib-v10-drawer-r2-pbi-buku-infaq-v2-softdark2-sb1-tb5';
+const CACHE_NAME = 'fiqh-al-lahib-v10-drawer-r2-pbi-buku-infaq-v2-softdark2-sb1-tb6';
 const CORE_ASSETS = [
   './images/qr-infaq-duitnow.jpg',
   './',
