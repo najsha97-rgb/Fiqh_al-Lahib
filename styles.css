@@ -4784,3 +4784,76 @@
     }
   }
 }
+
+/* === FOOTER_UKIRAN_QR_TRANSPARENT_V1 === */
+:root {
+  --ft-ukir-frieze: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='74' height='54' viewBox='0 0 74 54'%3E %3Ccircle cx='37' cy='27' r='20' fill='none' stroke='%2392400e' stroke-opacity='0.095' stroke-width='0.8' stroke-dasharray='3 3'/%3E %3Cpath d='M37 10 C43 18 43 23 37 27 C31 23 31 18 37 10 Z M54 27 C46 33 41 33 37 27 C41 21 46 21 54 27 Z M37 44 C31 36 31 31 37 27 C43 31 43 36 37 44 Z M20 27 C28 21 33 21 37 27 C33 33 28 33 20 27 Z' fill='%23064e3b' fill-opacity='0.05' stroke='%23064e3b' stroke-opacity='0.13' stroke-width='0.95'/%3E %3Cpolygon points='48.31,38.31 37.00,35.00 25.69,38.31 29.00,27.00 25.69,15.69 37.00,19.00 48.31,15.69 45.00,27.00' fill='none' stroke='%23047857' stroke-opacity='0.095' stroke-width='0.8'/%3E %3Ccircle cx='37' cy='27' r='2.5' fill='%23047857' fill-opacity='0.13'/%3E %3C/svg%3E");
+  --ft-ukir-size: 74px 54px;
+  --ft-ukir-op: 0.92;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-theme="sepia"]):not(:has(> head > meta[name="color-scheme"][content="light"])) {
+    --ft-ukir-frieze: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='74' height='54' viewBox='0 0 74 54'%3E %3Ccircle cx='37' cy='27' r='20' fill='none' stroke='%23fcd34d' stroke-opacity='0.15' stroke-width='0.8' stroke-dasharray='3 3'/%3E %3Cpath d='M37 10 C43 18 43 23 37 27 C31 23 31 18 37 10 Z M54 27 C46 33 41 33 37 27 C41 21 46 21 54 27 Z M37 44 C31 36 31 31 37 27 C43 31 43 36 37 44 Z M20 27 C28 21 33 21 37 27 C33 33 28 33 20 27 Z' fill='%236ee7b7' fill-opacity='0.05' stroke='%236ee7b7' stroke-opacity='0.21' stroke-width='0.95'/%3E %3Cpolygon points='48.31,38.31 37.00,35.00 25.69,38.31 29.00,27.00 25.69,15.69 37.00,19.00 48.31,15.69 45.00,27.00' fill='none' stroke='%23fef08a' stroke-opacity='0.15' stroke-width='0.8'/%3E %3Ccircle cx='37' cy='27' r='2.5' fill='%23fef08a' fill-opacity='0.21'/%3E %3C/svg%3E");
+    --ft-ukir-op: 0.95;
+  }
+}
+:root:has(> head > meta[name="color-scheme"][content="dark"]),
+:root[data-theme="dark"],
+body[data-theme="dark"],
+html[data-theme="dark"],
+[data-theme="dark"] {
+  --ft-ukir-frieze: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='74' height='54' viewBox='0 0 74 54'%3E %3Ccircle cx='37' cy='27' r='20' fill='none' stroke='%23fcd34d' stroke-opacity='0.15' stroke-width='0.8' stroke-dasharray='3 3'/%3E %3Cpath d='M37 10 C43 18 43 23 37 27 C31 23 31 18 37 10 Z M54 27 C46 33 41 33 37 27 C41 21 46 21 54 27 Z M37 44 C31 36 31 31 37 27 C43 31 43 36 37 44 Z M20 27 C28 21 33 21 37 27 C33 33 28 33 20 27 Z' fill='%236ee7b7' fill-opacity='0.05' stroke='%236ee7b7' stroke-opacity='0.21' stroke-width='0.95'/%3E %3Cpolygon points='48.31,38.31 37.00,35.00 25.69,38.31 29.00,27.00 25.69,15.69 37.00,19.00 48.31,15.69 45.00,27.00' fill='none' stroke='%23fef08a' stroke-opacity='0.15' stroke-width='0.8'/%3E %3Ccircle cx='37' cy='27' r='2.5' fill='%23fef08a' fill-opacity='0.21'/%3E %3C/svg%3E");
+  --ft-ukir-op: 0.95;
+}
+.app-footer {
+  position: relative;
+  isolation: isolate;
+}
+.app-footer::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  background-image: var(--ft-ukir-frieze);
+  background-repeat: repeat;
+  background-size: var(--ft-ukir-size);
+  background-position: center center;
+  opacity: var(--ft-ukir-op);
+  -webkit-mask-image: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.96) 78%);
+  mask-image: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.96) 78%);
+}
+.app-footer::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 1.5px;
+  pointer-events: none;
+  z-index: 1;
+  background: linear-gradient(90deg, rgba(110,231,183,0.14), rgba(252,211,77,0.56), rgba(110,231,183,0.14));
+  opacity: 0.85;
+}
+@media print {
+  .app-footer::before,
+  .app-footer::after {
+    display: none !important;
+  }
+}
+.pwa-infaq-card {
+  background: transparent !important;
+  background-color: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+html[data-theme="light"] .pwa-infaq-card,
+html[data-theme="sepia"] .pwa-infaq-card,
+body[data-theme="light"] .pwa-infaq-card,
+body[data-theme="sepia"] .pwa-infaq-card,
+[data-theme="dark"] .pwa-infaq-card,
+body.dark .pwa-infaq-card {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+/* === END_FOOTER_UKIRAN_QR_TRANSPARENT_V1 === */
