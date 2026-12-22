@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fiqh-al-lahib-v13-calm1-infaqmodal';
+const CACHE_NAME = 'fiqh-al-lahib-v14-logo';
 const CORE_ASSETS = [
   './images/qr-infaq-duitnow.jpg',
   './',
@@ -13,7 +13,7 @@ const CORE_ASSETS = [
   './images/Frontpage_Clean.jpg',
   './images/Frontpage_Masjid_Crop.jpg',
   './images/Portal_Clean.jpg',
-  './images/MUIS_Logo_Clean.png',
+  './images/logo-fiqh-al-lahib.svg',
   './images/kulit-ghilaf.jpg',
   './images/infografik-01.png',
   './images/infografik-02.png',

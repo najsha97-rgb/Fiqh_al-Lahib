@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 144" fill="none">
+  <defs>
+    <linearGradient id="fl_shield" x1="16" y1="8" x2="104" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f3d28"/>
+      <stop offset="0.55" stop-color="#0a291b"/>
+      <stop offset="1" stop-color="#071d13"/>
+    </linearGradient>
+    <linearGradient id="fl_gold" x1="20" y1="12" x2="100" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fef08a"/>
+      <stop offset="0.5" stop-color="#eab308"/>
+      <stop offset="1" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="fl_flame_outer" x1="60" y1="26" x2="60" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fef9c3"/>
+      <stop offset="0.45" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="fl_flame_inner" x1="60" y1="42" x2="60" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#fde047"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+    <radialGradient id="fl_glow" cx="60" cy="58" r="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Pointed Mihrab Crest Shield -->
+  <path d="M60 6C74 16 96 22 106 30V78C106 108 82 126 60 138C38 126 14 108 14 78V30C24 22 46 16 60 6Z" fill="url(#fl_shield)" stroke="url(#fl_gold)" stroke-width="3.2"/>
+  <path d="M60 13C72 21 91 26 99 33V77C99 102 79 118 60 129C41 118 21 102 21 77V33C29 26 48 21 60 13Z" stroke="#fde68a" stroke-opacity="0.35" stroke-width="1.2"/>
+
+  <!-- Subtle Glow Behind Flame -->
+  <circle cx="60" cy="58" r="34" fill="url(#fl_glow)"/>
+
+  <!-- Crown Star -->
+  <polygon points="60,18 62.6,23.5 68.5,24.2 64,28.2 65.2,34 60,31 54.8,34 56,28.2 51.5,24.2 57.4,23.5" fill="#fde68a" opacity="0.9"/>
+
+  <!-- Luminous Flame of Conviction (al-Lahib) -->
+  <path d="M60 32C67 43 78 52 78 67C78 79 69.8 87 60 87C50.2 87 42 79 42 67C42 56 48 48 52 42C51 49 54 52 57 49C58 43 58 37 60 32Z" fill="url(#fl_flame_outer)"/>
+  <path d="M60 48C64.5 55 70 61 70 70C70 77.5 65.5 82.5 60 82.5C54.5 82.5 50 77.5 50 70C50 62 55.5 56 60 48Z" fill="url(#fl_flame_inner)"/>
+
+  <!-- Open Kitab / Jurisprudence Pages -->
+  <path d="M29 90C39 85 50 86 60 93C70 86 81 85 91 90V108C81 103 70 104 60 111C50 104 39 103 29 108V90Z" fill="#14532d" stroke="url(#fl_gold)" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M60 93V111" stroke="url(#fl_gold)" stroke-width="2.2"/>
+  <path d="M35 94C42 91 49 92 55 96M35 100C42 97 49 98 55 102M85 94C78 91 71 92 65 96M85 100C78 97 71 98 65 102" stroke="#fde68a" stroke-opacity="0.72" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Golden Pedestal Flourish -->
+  <path d="M40 118H80" stroke="url(#fl_gold)" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="60" cy="118" r="3" fill="#fde68a"/>
+</svg>
