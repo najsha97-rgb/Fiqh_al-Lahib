@@ -1,18 +1,16 @@
-const CACHE_NAME = 'fiqh-al-lahib-v14-logo';
+const CACHE_NAME = 'fiqh-al-lahib-v15-membara';
 const CORE_ASSETS = [
   './images/qr-infaq-duitnow.jpg',
   './',
   './index.html',
-  './styles.css?v=13_calm1',
+  './styles.css?v=14_membara',
   './app.js',
   './data.js',
   './manifest.json',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/maskable-512.png',
-  './images/Frontpage_Clean.jpg',
-  './images/Frontpage_Masjid_Crop.jpg',
-  './images/Portal_Clean.jpg',
+  './images/Sheikh_Zayed_Membara.jpg',
   './images/logo-fiqh-al-lahib.svg',
   './images/kulit-ghilaf.jpg',
   './images/infografik-01.png',

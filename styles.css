@@ -346,24 +346,26 @@
     z-index: -1;
     pointer-events: none;
     background:
-      linear-gradient(145deg, rgba(224, 240, 254, 0.50) 0%, rgba(235, 232, 253, 0.46) 52%, rgba(228, 240, 254, 0.36) 100%),
-      url('./images/Portal_Clean.jpg') center top / cover no-repeat;
+      linear-gradient(145deg, rgba(253, 248, 240, 0.56) 0%, rgba(250, 240, 228, 0.46) 52%, rgba(252, 243, 232, 0.36) 100%),
+      url('./images/Sheikh_Zayed_Membara.jpg') center center / cover no-repeat;
     opacity: 0.78;
   }
   :root[data-theme="dark"] body::before {
     background-image:
-      linear-gradient(155deg, rgba(38, 53, 99, 0.51) 0%, rgba(46, 47, 99, 0.41) 54%, rgba(40, 57, 103, 0.29) 100%),
-      url('./images/Frontpage_Clean.jpg');
+      linear-gradient(155deg, rgba(16, 19, 24, 0.54) 0%, rgba(36, 20, 16, 0.42) 54%, rgba(18, 21, 26, 0.32) 100%),
+      url('./images/Sheikh_Zayed_Membara.jpg');
+    background-position: center center;
     opacity: 0.80;
-    filter: saturate(0.95) brightness(1.02);
+    filter: saturate(1.04) brightness(0.96);
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]):not([data-theme="sepia"]) body::before {
       background-image:
-        linear-gradient(155deg, rgba(29, 41, 76, 0.57) 0%, rgba(36, 37, 77, 0.47) 54%, rgba(31, 44, 80, 0.35) 100%),
-        url('./images/Frontpage_Clean.jpg');
+        linear-gradient(155deg, rgba(16, 19, 24, 0.56) 0%, rgba(36, 20, 16, 0.44) 54%, rgba(18, 21, 26, 0.34) 100%),
+        url('./images/Sheikh_Zayed_Membara.jpg');
+      background-position: center center;
       opacity: 0.80;
-      filter: saturate(0.95) brightness(1.02);
+      filter: saturate(1.04) brightness(0.96);
     }
   }
 
@@ -1012,9 +1014,9 @@
     position: absolute;
     inset: -2%;
     background:
-      linear-gradient(135deg, rgba(226, 241, 254, 0.42) 0%, rgba(236, 232, 253, 0.34) 55%, transparent 100%),
-      url('./images/Portal_Clean.jpg') center top / cover no-repeat;
-    opacity: 0.94;
+      linear-gradient(135deg, rgba(252, 245, 236, 0.44) 0%, rgba(246, 233, 218, 0.30) 55%, transparent 100%),
+      url('./images/Sheikh_Zayed_Membara.jpg') center 52% / cover no-repeat;
+    opacity: 0.96;
     mask-image: none;
     pointer-events: none;
     will-change: transform;
@@ -1026,8 +1028,8 @@
     background: linear-gradient(
       90deg,
       color-mix(in oklab, var(--surface) 24%, transparent) 0%,
-      color-mix(in oklab, #eef4fc 54%, transparent) 24%,
-      color-mix(in oklab, #f3f1fc 48%, transparent) 48%,
+      color-mix(in oklab, #faf3ea 52%, transparent) 24%,
+      color-mix(in oklab, #f7ece0 44%, transparent) 48%,
       color-mix(in oklab, var(--surface) 12%, transparent) 66%,
       transparent 78%
     );
@@ -1035,18 +1037,20 @@
   }
   :root[data-theme="dark"] .hero-photo-bg {
     background-image:
-      linear-gradient(125deg, rgba(38, 53, 99, 0.53) 0%, rgba(47, 48, 101, 0.37) 52%, rgba(40, 57, 103, 0.19) 100%),
-      url('./images/Frontpage_Clean.jpg');
+      linear-gradient(125deg, rgba(16, 19, 24, 0.56) 0%, rgba(42, 22, 16, 0.34) 52%, rgba(16, 19, 24, 0.16) 100%),
+      url('./images/Sheikh_Zayed_Membara.jpg');
+    background-position: center 52%;
     opacity: 0.96;
-    filter: brightness(1.04);
+    filter: saturate(1.05) brightness(1.0);
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]):not([data-theme="sepia"]) .hero-photo-bg {
       background-image:
-        linear-gradient(125deg, rgba(29, 41, 76, 0.59) 0%, rgba(37, 38, 79, 0.43) 52%, rgba(31, 44, 80, 0.25) 100%),
-        url('./images/Frontpage_Clean.jpg');
+        linear-gradient(125deg, rgba(16, 19, 24, 0.58) 0%, rgba(42, 22, 16, 0.36) 52%, rgba(16, 19, 24, 0.18) 100%),
+        url('./images/Sheikh_Zayed_Membara.jpg');
+      background-position: center 52%;
       opacity: 0.96;
-      filter: brightness(1.04);
+      filter: saturate(1.05) brightness(1.0);
     }
   }
   .hero-geo-bg {
@@ -4195,21 +4199,21 @@
     border-radius: 4px;
   }
 
-  /* Frontpage Hero (Frontpage_Masjid_Crop.jpg + Compact Top-Left MUIS Card + Slim 4-Pillar Bar Above Portal) */
+  /* Frontpage Hero (Sheikh_Zayed_Membara.jpg + Obsidian-Ember Glass Card + Slim 4-Pillar Bar Above Portal) */
   .hero.hero-muis-frontpage {
     padding: 0.85rem 1.15rem 1.25rem;
-    background: #09170f;
+    background: #111519;
     border-bottom: none;
   }
   .hero.hero-muis-frontpage .hero-photo-bg {
     background:
-      linear-gradient(180deg, rgba(7, 18, 12, 0.14) 0%, rgba(7, 18, 12, 0.03) 60%, rgba(7, 18, 12, 0.22) 100%),
-      url('./images/Frontpage_Masjid_Crop.jpg') right bottom / cover no-repeat;
+      linear-gradient(180deg, rgba(12, 14, 18, 0.22) 0%, rgba(16, 14, 15, 0.04) 56%, rgba(14, 12, 14, 0.34) 100%),
+      url('./images/Sheikh_Zayed_Membara.jpg') center 52% / cover no-repeat;
     opacity: 1;
     filter: none;
   }
   .hero.hero-muis-frontpage::after {
-    background: linear-gradient(90deg, rgba(6, 16, 10, 0.42) 0%, rgba(6, 16, 10, 0.08) 38%, transparent 56%);
+    background: linear-gradient(90deg, rgba(12, 13, 17, 0.56) 0%, rgba(22, 15, 13, 0.16) 40%, transparent 58%);
   }
 
   .hero-muis-layout {
@@ -4224,11 +4228,11 @@
     overflow: hidden;
     padding: 1.45rem 1.65rem;
     border-radius: 16px;
-    background: rgba(10, 20, 14, 0.72);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 255, 255, 0.16);
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.42);
+    background: rgba(16, 15, 18, 0.78);
+    backdrop-filter: blur(11px);
+    -webkit-backdrop-filter: blur(11px);
+    border: 1px solid rgba(245, 158, 11, 0.28);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(251, 191, 36, 0.14);
     color: #f8faf8;
   }
   @media (min-width: 1024px) {
@@ -4299,20 +4303,20 @@
     }
   }
   .hero-card-muis .hero-kicker {
-    background: rgba(94, 163, 66, 0.22);
-    color: #d9f99d;
-    border-color: rgba(163, 230, 53, 0.35);
+    background: rgba(180, 83, 9, 0.28);
+    color: #fde68a;
+    border-color: rgba(245, 158, 11, 0.46);
     letter-spacing: 0.04em;
     max-width: 100%;
     white-space: normal;
   }
   .hero-card-muis .hero-collapse-btn {
-    background: rgba(255, 255, 255, 0.1);
-    border-color: rgba(255, 255, 255, 0.28);
-    color: #f1f5f9;
+    background: rgba(255, 255, 255, 0.09);
+    border-color: rgba(251, 191, 36, 0.30);
+    color: #fef3c7;
   }
   .hero-card-muis .hero-collapse-btn:hover {
-    background: rgba(255, 255, 255, 0.2);
+    background: rgba(245, 158, 11, 0.20);
   }
   .hero-muis-crest {
     width: 52px;
@@ -4325,10 +4329,10 @@
     font-size: clamp(1.95rem, 3.6vw, 2.95rem);
   }
   .hero-card-muis .hero-title-accent {
-    color: #d9f99d;
+    color: #fbbf24;
   }
   .hero-card-muis .hero-accent-rule {
-    background: #84cc16;
+    background: linear-gradient(90deg, #f59e0b, #ea580c);
   }
   .hero-card-muis .hero-ar {
     color: #fde68a;
@@ -4371,28 +4375,29 @@
     font-size: 0.94rem;
   }
   .hero-card-muis .hero-gold-btn {
-    background: linear-gradient(135deg, #5e9b2c, #447a1c);
-    border-color: #84cc16;
+    background: linear-gradient(135deg, #c2410c, #9a3412);
+    border-color: #f59e0b;
     color: #ffffff;
+    box-shadow: 0 4px 14px rgba(194, 65, 12, 0.35);
   }
   .hero-card-muis .hero-gold-btn:hover {
-    background: linear-gradient(135deg, #6ab033, #4e8c20);
+    background: linear-gradient(135deg, #d9531e, #b43c16);
   }
   .hero-card-muis .hero-outline-btn {
-    background: rgba(15, 28, 20, 0.56);
-    border-color: rgba(255, 255, 255, 0.42);
-    color: #ffffff;
+    background: rgba(20, 16, 15, 0.62);
+    border-color: rgba(251, 191, 36, 0.40);
+    color: #fef3c7;
   }
   .hero-card-muis .hero-outline-btn:hover {
-    background: rgba(255, 255, 255, 0.16);
-    border-color: #ffffff;
+    background: rgba(245, 158, 11, 0.18);
+    border-color: #fde68a;
   }
   .hero-card-muis .hero-credit-pill,
   .hero-card-muis .hero-credit-pill strong {
-    color: #d9f99d;
+    color: #6ee7b7;
   }
 
-  /* Slim Dark-Green 4-Pillar Moto Bar (Placed Above Portal, Below Mosque Reflection) */
+  /* Slim Obsidian-Ember 4-Pillar Moto Bar (Placed Above Portal, Below Mosque Reflection) */
   .hero-wrap.is-compact .muis-pillar-bar {
     display: none;
   }
@@ -4400,26 +4405,26 @@
     max-width: 1320px;
     width: calc(100% - 2rem);
     margin: 0.6rem auto 0;
-    background: linear-gradient(90deg, rgba(8, 43, 12, 0.94) 0%, rgba(12, 56, 18, 0.94) 100%);
-    border: 1px solid rgba(132, 204, 22, 0.28);
+    background: linear-gradient(90deg, rgba(20, 18, 20, 0.94) 0%, rgba(44, 22, 17, 0.93) 52%, rgba(24, 19, 18, 0.94) 100%);
+    border: 1px solid rgba(245, 158, 11, 0.32);
     border-radius: 12px;
     padding: 0.48rem 0.9rem;
     display: grid;
     grid-template-columns: minmax(210px, 1.05fr) minmax(0, 2.25fr);
     align-items: center;
     gap: 0.85rem;
-    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.34);
     color: #ffffff;
   }
   .muis-pillar-quote {
     font-size: 0.78rem;
     line-height: 1.4;
     color: rgba(248, 250, 252, 0.94);
-    border-inline-end: 1px solid rgba(255, 255, 255, 0.18);
+    border-inline-end: 1px solid rgba(251, 191, 36, 0.22);
     padding-inline-end: 0.8rem;
   }
   .muis-pillar-quote strong {
-    color: #fde047;
+    color: #fbbf24;
   }
   .muis-pillar-grid {
     display: grid;
@@ -4434,15 +4439,15 @@
     gap: 0.16rem;
     padding: 0.34rem 0.4rem;
     border-radius: 9px;
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(251, 191, 36, 0.16);
+    background: rgba(255, 255, 255, 0.04);
     color: #ffffff;
     cursor: pointer;
     transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.16s ease;
   }
   .muis-pillar-item:hover {
-    background: rgba(132, 204, 22, 0.18);
-    border-color: rgba(163, 230, 53, 0.55);
+    background: rgba(217, 119, 6, 0.22);
+    border-color: rgba(251, 191, 36, 0.58);
     transform: translateY(-1px);
   }
   .mp-title {
@@ -4457,8 +4462,8 @@
     width: 26px;
     height: 26px;
     border-radius: 50%;
-    background: rgba(255, 255, 255, 0.14);
-    color: #bef264;
+    background: rgba(217, 119, 6, 0.24);
+    color: #fde68a;
   }
   .mp-sub {
     font-size: 0.64rem;
@@ -4466,7 +4471,7 @@
     color: rgba(241, 245, 249, 0.88);
   }
 
-  /* Blok Bar Portal (Portal_Clean.jpg) */
+  /* Blok Bar Portal (Sheikh_Zayed_Membara.jpg) */
   .floating-dock-shell {
     margin-top: 0.65rem;
   }
@@ -4480,14 +4485,14 @@
     display: flex;
     align-items: center;
     box-shadow: var(--shadow-sm);
-    background: #1d3423;
+    background: #1a1414;
   }
   .portal-banner-bg {
     position: absolute;
     inset: 0;
     background:
-      linear-gradient(90deg, rgba(12, 26, 16, 0.84) 0%, rgba(16, 34, 20, 0.52) 48%, rgba(16, 34, 20, 0.22) 100%),
-      url('./images/Portal_Clean.jpg') center 44% / cover no-repeat;
+      linear-gradient(90deg, rgba(16, 13, 14, 0.84) 0%, rgba(44, 20, 15, 0.50) 48%, rgba(20, 15, 14, 0.18) 100%),
+      url('./images/Sheikh_Zayed_Membara.jpg') center 54% / cover no-repeat;
     pointer-events: none;
   }
   .portal-banner-content {
@@ -4545,9 +4550,9 @@
     align-items: center;
     padding: 0.35rem 0.72rem;
     border-radius: 10px;
-    background: rgba(8, 22, 13, 0.66);
+    background: rgba(18, 14, 14, 0.68);
     backdrop-filter: blur(6px);
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(251, 191, 36, 0.24);
   }
   .portal-stat-chip strong {
     font-size: 0.92rem;
@@ -4565,13 +4570,13 @@
     min-block-size: 38px;
     padding: 0.44rem 0.95rem;
     border-radius: 10px;
-    border: 1px solid #bef264;
-    background: linear-gradient(135deg, #5e9b2c, #447a1c);
+    border: 1px solid #fbbf24;
+    background: linear-gradient(135deg, #c2410c, #9a3412);
     color: #ffffff;
     font-size: 0.82rem;
     font-weight: 700;
     cursor: pointer;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.38);
     transition: transform 0.14s ease, filter 0.14s ease;
   }
   .portal-jump-btn:hover {
@@ -4932,40 +4937,85 @@ body[data-theme="sepia"] .app-footer .pwa-infaq-thanks,
 }
 /* === END_FOOTER_SPLIT_TRANSPARENT_QR_V1 === */
 
-/* === TWO_TONE_MAIN_SIDEBAR_CALM_V4 (Deep Sapphire-Slate + Warm Smoked Umber) === */
+/* === TWO_TONE_MAIN_SIDEBAR_MEMBARA_V5 (Obsidian Slate + Bara Ambar-Tembaga + Smoked Mahogany + Sentuhan Zamrud) === */
 :root {
-  --bg-light: #f2f5f9;
-  --bg-dark: #131c2b;
+  --bg-light: #faf6f0;
+  --bg-dark: #14181d;
   --surface-light: #fffdf9;
-  --surface-dark: #1a2840;
-  --surface-alt-light: #e5ebf3;
-  --surface-alt-dark: #2c2420;
-  --surface-elevated-light: #f7f9fc;
-  --surface-elevated-dark: #21314d;
-  --primary-light: #1e3a8a;
-  --primary-dark: #93c5fd;
-  --primary-soft-light: #e8eef8;
-  --primary-soft-dark: #253654;
-  --btn-active-bg-light: #1e3a8a;
-  --btn-active-bg-dark: #2563eb;
-  --btn-active-border-light: #1e3a8a;
-  --btn-active-border-dark: #93c5fd;
+  --surface-dark: #1b2028;
+  --surface-alt-light: #f2eae0;
+  --surface-alt-dark: #281c18;
+  --surface-elevated-light: #fffaf3;
+  --surface-elevated-dark: #222731;
+  --text-light: #1a120d;
+  --text-dark: #f8fafc;
+  --text-muted-light: #5c3d2e;
+  --text-muted-dark: #e2d5c8;
+  --primary-light: #8c2d19;
+  --primary-dark: #fbbf24;
+  --primary-contrast-light: #ffffff;
+  --primary-contrast-dark: #1a0f08;
+  --primary-soft-light: #faece4;
+  --primary-soft-dark: #38231a;
+  --gold-light: #783c07;
+  --gold-dark: #fde68a;
+  --gold-bright-light: #b45309;
+  --gold-bright-dark: #f59e0b;
+  --gold-soft-light: #fcf3e3;
+  --gold-soft-dark: #3b2a1e;
+  --border-light: #e5d8c8;
+  --border-dark: #342b28;
+  --border-strong-light: #cbb59c;
+  --border-strong-dark: #543d32;
+  --scrollbar-thumb-light: #bfa48b;
+  --scrollbar-thumb-dark: #5b4338;
+  --scrollbar-track-light: #f2eae0;
+  --scrollbar-track-dark: #1d1817;
+  --btn-bg-light: #fffdf9;
+  --btn-bg-dark: #272223;
+  --btn-border-light: #dfd0be;
+  --btn-border-dark: #453630;
+  --btn-hover-bg-light: #f7ede2;
+  --btn-hover-bg-dark: #352721;
+  --btn-hover-border-light: #c28d5d;
+  --btn-hover-border-dark: #d97706;
+  --btn-active-bg-light: #8c2d19;
+  --btn-active-bg-dark: #b45309;
+  --btn-active-border-light: #8c2d19;
+  --btn-active-border-dark: #fbbf24;
   --btn-active-text-light: #ffffff;
   --btn-active-text-dark: #ffffff;
+  --topbar-crown: #b45309;
+  --topbar-surface: linear-gradient(90deg, rgba(255, 250, 243, 0.94) 0%, rgba(251, 243, 232, 0.95) 55%, rgba(247, 234, 222, 0.94) 100%);
+  --music-strip-surface: linear-gradient(90deg, rgba(249, 241, 231, 0.92) 0%, rgba(252, 245, 234, 0.92) 50%, rgba(244, 235, 227, 0.92) 100%);
+}
+:root[data-theme="dark"] {
+  --topbar-crown: #d97706;
+  --topbar-surface: linear-gradient(90deg, rgba(20, 24, 30, 0.94) 0%, rgba(36, 22, 18, 0.94) 60%, rgba(26, 22, 22, 0.94) 100%);
+  --topbar-scrim: radial-gradient(ellipse 70% 90% at 50% 50%, rgba(32, 22, 19, 0.44) 0%, transparent 100%);
+  --music-strip-surface: linear-gradient(90deg, rgba(22, 24, 29, 0.92) 0%, rgba(40, 24, 18, 0.90) 50%, rgba(23, 23, 27, 0.92) 100%);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-theme="sepia"]) {
+    --topbar-crown: #d97706;
+    --topbar-surface: linear-gradient(90deg, rgba(20, 24, 30, 0.94) 0%, rgba(36, 22, 18, 0.94) 60%, rgba(26, 22, 22, 0.94) 100%);
+    --topbar-scrim: radial-gradient(ellipse 70% 90% at 50% 50%, rgba(32, 22, 19, 0.44) 0%, transparent 100%);
+    --music-strip-surface: linear-gradient(90deg, rgba(22, 24, 29, 0.92) 0%, rgba(40, 24, 18, 0.90) 50%, rgba(23, 23, 27, 0.92) 100%);
+  }
 }
 
 /* Light Theme */
 :root:not([data-theme="dark"]):not([data-theme="sepia"]) .topbar,
 :root[data-theme="light"] .topbar,
 [data-theme="light"] .topbar {
-  background: linear-gradient(90deg, rgba(244, 247, 252, 0.95) 0%, rgba(235, 240, 248, 0.95) 100%);
-  border-bottom-color: rgba(30, 58, 138, 0.18);
+  background: var(--manuscript-frieze) center center / 120px 64px repeat, linear-gradient(90deg, rgba(255, 250, 243, 0.95) 0%, rgba(248, 238, 226, 0.95) 100%);
+  border-bottom-color: rgba(180, 83, 9, 0.24);
 }
 :root:not([data-theme="dark"]):not([data-theme="sepia"]) .reader-article,
 :root[data-theme="light"] .reader-article,
 [data-theme="light"] .reader-article {
-  background: linear-gradient(160deg, rgba(255, 253, 249, 0.97) 0%, rgba(247, 249, 253, 0.96) 100%);
-  border-color: rgba(30, 58, 138, 0.18);
+  background: linear-gradient(160deg, rgba(255, 253, 249, 0.97) 0%, rgba(251, 245, 236, 0.96) 100%);
+  border-color: rgba(180, 83, 9, 0.20);
 }
 :root:not([data-theme="dark"]):not([data-theme="sepia"]) #readerSidebar,
 :root:not([data-theme="dark"]):not([data-theme="sepia"]) .reader-sidebar,
@@ -4973,16 +5023,16 @@ body[data-theme="sepia"] .app-footer .pwa-infaq-thanks,
 [data-theme="light"] #readerSidebar,
 :root[data-theme="light"] .reader-sidebar,
 [data-theme="light"] .reader-sidebar {
-  background: linear-gradient(180deg, rgba(226, 232, 242, 0.97) 0%, rgba(215, 223, 236, 0.98) 100%);
-  border-color: rgba(30, 58, 138, 0.22);
-  color: #132444;
+  background: linear-gradient(180deg, rgba(240, 229, 215, 0.97) 0%, rgba(231, 217, 200, 0.98) 100%);
+  border-color: rgba(140, 45, 25, 0.22);
+  color: #3a2318;
 }
 :root:not([data-theme="dark"]):not([data-theme="sepia"]) #readerSidebar .sidebar-search,
 :root[data-theme="light"] #readerSidebar .sidebar-search,
 [data-theme="light"] #readerSidebar .sidebar-search {
   background: rgba(255, 255, 255, 0.94);
-  border-color: rgba(30, 58, 138, 0.22);
-  color: #132444;
+  border-color: rgba(140, 45, 25, 0.22);
+  color: #2b1810;
 }
 
 /* Sepia Theme */
@@ -5005,77 +5055,77 @@ body[data-theme="sepia"] .app-footer .pwa-infaq-thanks,
   border-color: rgba(140, 96, 56, 0.28);
 }
 
-/* Dark Theme (Eye-Friendly Calm Matte Two-Tone) */
+/* Dark Theme (Eye-Friendly Calm Obsidian + Smoked Mahogany Ember Two-Tone) */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]):not([data-theme="sepia"]) .topbar {
-    background: linear-gradient(90deg, rgba(22, 34, 54, 0.94) 0%, rgba(36, 30, 27, 0.94) 100%);
-    border-bottom-color: rgba(130, 170, 224, 0.22);
+    background: var(--manuscript-frieze) center center / 120px 64px repeat, linear-gradient(90deg, rgba(20, 24, 30, 0.95) 0%, rgba(40, 23, 18, 0.95) 100%);
+    border-bottom-color: rgba(245, 158, 11, 0.26);
   }
   :root:not([data-theme="light"]):not([data-theme="sepia"]) .reader-article {
-    background: linear-gradient(160deg, rgba(26, 40, 64, 0.94) 0%, rgba(20, 31, 51, 0.96) 100%);
-    border-color: rgba(130, 170, 224, 0.22);
+    background: linear-gradient(160deg, rgba(24, 29, 36, 0.95) 0%, rgba(18, 22, 28, 0.97) 100%);
+    border-color: rgba(245, 158, 11, 0.22);
   }
   :root:not([data-theme="light"]):not([data-theme="sepia"]) #readerSidebar,
   :root:not([data-theme="light"]):not([data-theme="sepia"]) .reader-sidebar {
-    background: linear-gradient(180deg, rgba(48, 39, 34, 0.96) 0%, rgba(36, 30, 26, 0.98) 100%);
-    border-color: rgba(216, 186, 138, 0.22);
-    color: #f2ede6;
+    background: linear-gradient(180deg, rgba(44, 28, 23, 0.96) 0%, rgba(31, 20, 17, 0.98) 100%);
+    border-color: rgba(245, 158, 11, 0.24);
+    color: #f4ece3;
   }
   :root:not([data-theme="light"]):not([data-theme="sepia"]) #readerSidebar .sidebar-search {
-    background: rgba(22, 18, 16, 0.84);
-    border-color: rgba(216, 186, 138, 0.22);
-    color: #f3f6f8;
+    background: rgba(18, 13, 12, 0.86);
+    border-color: rgba(245, 158, 11, 0.26);
+    color: #f8fafc;
   }
   :root:not([data-theme="light"]):not([data-theme="sepia"]) #readerSidebar .sidebar-chap-btn {
-    background: rgba(64, 52, 44, 0.78);
-    border-color: rgba(216, 186, 138, 0.22);
-    color: #f3e2bc;
+    background: rgba(66, 38, 28, 0.78);
+    border-color: rgba(245, 158, 11, 0.26);
+    color: #fde68a;
   }
   :root:not([data-theme="light"]):not([data-theme="sepia"]) #readerSidebar .sidebar-sub-btn {
-    color: #f2ede6;
+    color: #f4ece3;
   }
   :root:not([data-theme="light"]):not([data-theme="sepia"]) #readerSidebar .sidebar-sub-btn:hover {
-    background: rgba(216, 186, 138, 0.14);
-    color: #f8fafc;
+    background: rgba(245, 158, 11, 0.14);
+    color: #ffffff;
   }
 }
 :root[data-theme="dark"] .topbar,
 [data-theme="dark"] .topbar {
-  background: linear-gradient(90deg, rgba(22, 34, 54, 0.94) 0%, rgba(36, 30, 27, 0.94) 100%);
-  border-bottom-color: rgba(130, 170, 224, 0.22);
+  background: var(--manuscript-frieze) center center / 120px 64px repeat, linear-gradient(90deg, rgba(20, 24, 30, 0.95) 0%, rgba(40, 23, 18, 0.95) 100%);
+  border-bottom-color: rgba(245, 158, 11, 0.26);
 }
 :root[data-theme="dark"] .reader-article,
 [data-theme="dark"] .reader-article {
-  background: linear-gradient(160deg, rgba(26, 40, 64, 0.94) 0%, rgba(20, 31, 51, 0.96) 100%);
-  border-color: rgba(130, 170, 224, 0.22);
+  background: linear-gradient(160deg, rgba(24, 29, 36, 0.95) 0%, rgba(18, 22, 28, 0.97) 100%);
+  border-color: rgba(245, 158, 11, 0.22);
 }
 :root[data-theme="dark"] #readerSidebar,
 [data-theme="dark"] #readerSidebar,
 :root[data-theme="dark"] .reader-sidebar,
 [data-theme="dark"] .reader-sidebar {
-  background: linear-gradient(180deg, rgba(48, 39, 34, 0.96) 0%, rgba(36, 30, 26, 0.98) 100%);
-  border-color: rgba(216, 186, 138, 0.22);
-  color: #f2ede6;
+  background: linear-gradient(180deg, rgba(44, 28, 23, 0.96) 0%, rgba(31, 20, 17, 0.98) 100%);
+  border-color: rgba(245, 158, 11, 0.24);
+  color: #f4ece3;
 }
 :root[data-theme="dark"] #readerSidebar .sidebar-search,
 [data-theme="dark"] #readerSidebar .sidebar-search {
-  background: rgba(22, 18, 16, 0.84);
-  border-color: rgba(216, 186, 138, 0.22);
-  color: #f3f6f8;
+  background: rgba(18, 13, 12, 0.86);
+  border-color: rgba(245, 158, 11, 0.26);
+  color: #f8fafc;
 }
 :root[data-theme="dark"] #readerSidebar .sidebar-chap-btn,
 [data-theme="dark"] #readerSidebar .sidebar-chap-btn {
-  background: rgba(64, 52, 44, 0.78);
-  border-color: rgba(216, 186, 138, 0.22);
-  color: #f3e2bc;
+  background: rgba(66, 38, 28, 0.78);
+  border-color: rgba(245, 158, 11, 0.26);
+  color: #fde68a;
 }
 :root[data-theme="dark"] #readerSidebar .sidebar-sub-btn,
 [data-theme="dark"] #readerSidebar .sidebar-sub-btn {
-  color: #f2ede6;
+  color: #f4ece3;
 }
 :root[data-theme="dark"] #readerSidebar .sidebar-sub-btn:hover,
 [data-theme="dark"] #readerSidebar .sidebar-sub-btn:hover {
-  background: rgba(216, 186, 138, 0.14);
-  color: #f8fafc;
+  background: rgba(245, 158, 11, 0.14);
+  color: #ffffff;
 }
-/* === END_TWO_TONE_MAIN_SIDEBAR_CALM_V4 === */
+/* === END_TWO_TONE_MAIN_SIDEBAR_MEMBARA_V5 === */
