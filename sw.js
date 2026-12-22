@@ -1,9 +1,9 @@
-const CACHE_NAME = 'fiqh-al-lahib-v15-membara';
+const CACHE_NAME = 'fiqh-al-lahib-v16-membara-redup';
 const CORE_ASSETS = [
   './images/qr-infaq-duitnow.jpg',
   './',
   './index.html',
-  './styles.css?v=14_membara',
+  './styles.css?v=15_membara_redup',
   './app.js',
   './data.js',
   './manifest.json',
